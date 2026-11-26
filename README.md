@@ -16,7 +16,7 @@
 - ✍️ **Resume Bullet Point Rewriter**: [https://atscheck.tech/rewriter](https://atscheck.tech/rewriter)
 - 📋 **Resume PDF Formatting Review**: [https://atscheck.tech/audit](https://atscheck.tech/audit)
 - 🎓 **Free ATS Resume Templates**: [https://atscheck.tech/templates](https://atscheck.tech/templates)
-- 🔑 **Role Keywords Directory (30 Guides)**: [https://atscheck.tech/keywords](https://atscheck.tech/keywords)
+- 🔑 **Role Keywords Directory (36 Guides)**: [https://atscheck.tech/keywords](https://atscheck.tech/keywords)
 - 📦 **Source Code Repository**: [https://github.com/Arnav20007/ats](https://github.com/Arnav20007/ats)
 
 ---
@@ -27,9 +27,15 @@ General resume-preparation checklists for Indian engineering freshers and campus
 
 * [TCS NQT Resume Keywords & Fresher Checklist](https://atscheck.tech/keywords/tcs-nqt) — Common CS topics such as Java, Python, OOP, and DBMS.
 * [Infosys Fresher Resume Keywords](https://atscheck.tech/keywords/infosys-fresher) — Software development, databases, and project examples.
+* [Capgemini Fresher ATS Resume Keywords](https://atscheck.tech/keywords/capgemini-fresher) — Pseudo-code, OOP concepts, cloud, and project checklists.
+* [Deloitte Analyst ATS Resume Format](https://atscheck.tech/keywords/deloitte-analyst) — SQL queries, Power BI, Excel modeling, and consulting bullets.
 * [Accenture Placement Resume Keywords](https://atscheck.tech/keywords/accenture-fresher) — Programming, cloud, and project topics.
 * [Cognizant GenC Resume Keywords](https://atscheck.tech/keywords/cognizant-fresher) — Full-stack, cloud, and development topics.
 * [Wipro Fresher Resume Keywords](https://atscheck.tech/keywords/wipro-fresher) — Programming, database, and project topics.
+* [HCLTech Fresher Resume Keywords](https://atscheck.tech/keywords/hcl-fresher) — Linux sysadmin, networking, Python scripting, and IT engineering.
+* [Java Developer Fresher Resume Keywords](https://atscheck.tech/keywords/java-developer-fresher) — Core Java, Spring Boot, Hibernate, REST APIs, and microservices.
+* [Python Developer Fresher Resume Keywords](https://atscheck.tech/keywords/python-developer-fresher) — Django, FastAPI, PostgreSQL, and backend scripting.
+* [College Student Internship ATS Resume Guide](https://atscheck.tech/keywords/internship-resume-ats) — Academic coursework, hackathon projects, and zero-experience formats.
 * [B.Tech CSE Fresher ATS Resume Keywords & Format (2026)](https://atscheck.tech/keywords/btech-cse-fresher) — Academic projects, GitHub links, and GPA formatting.
 * [BCA & MCA Placement ATS Resume Guide (2026)](https://atscheck.tech/keywords/bca-mca-fresher) — Full stack development and practical database project showcase.
 * [Overleaf and LaTeX Resume PDF Checks](https://atscheck.tech/keywords/overleaf-latex-ats) — Inspect selectable text and PDF reading order.
