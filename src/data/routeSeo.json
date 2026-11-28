@@ -341,6 +341,42 @@
     "path": "/keywords/mba-fresher-resume",
     "heading": "MBA Fresher ATS Resume Keywords"
   },
+  "keywords_fresher_resume_format": {
+    "title": "Fresher Resume Format: ATS Keywords & Guide | ATSCheck",
+    "description": "Best fresher resume format for ATS systems. Keywords, action verbs, and formatting rules for Indian graduates targeting IT, finance, and consulting roles. Free check.",
+    "path": "/keywords/fresher-resume-format",
+    "heading": "Fresher Resume Format — ATS Keywords & Guide"
+  },
+  "keywords_entry_level_software_engineer": {
+    "title": "Entry Level Software Engineer Resume Keywords | ATSCheck",
+    "description": "Top ATS resume keywords for entry-level software engineers. Java, Python, DSA, system design, and internship bullet formulas for campus hiring. Free ATS scan.",
+    "path": "/keywords/entry-level-software-engineer",
+    "heading": "Entry Level Software Engineer ATS Resume Keywords"
+  },
+  "keywords_resume_keywords_no_experience": {
+    "title": "Resume Keywords With No Experience — ATS Guide | ATSCheck",
+    "description": "How to write ATS resume keywords with zero work experience. Projects, certifications, internships, and coursework bullet formulas for freshers. Free ATS checker.",
+    "path": "/keywords/resume-keywords-no-experience",
+    "heading": "ATS Resume Keywords With No Experience"
+  },
+  "keywords_canada_sde_fresher": {
+    "title": "Canada SDE Fresher Resume Keywords & ATS Guide | ATSCheck",
+    "description": "ATS resume keywords for Indian freshers targeting Canada SDE roles. Cloud, full-stack, and distributed systems keywords for Canadian tech hiring. Free ATS check.",
+    "path": "/keywords/canada-sde-fresher",
+    "heading": "Canada SDE Fresher ATS Resume Keywords"
+  },
+  "keywords_uk_graduate_resume": {
+    "title": "UK Graduate Resume Keywords & ATS Format | ATSCheck",
+    "description": "ATS resume keywords for UK graduate tech and business roles. Python, cloud, fintech, and consulting bullets tailored to British graduate hiring. Free resume check.",
+    "path": "/keywords/uk-graduate-resume",
+    "heading": "UK Graduate ATS Resume Keywords"
+  },
+  "keywords_singapore_tech_fresher": {
+    "title": "Singapore Tech Fresher Resume Keywords | ATSCheck",
+    "description": "ATS resume keywords for Indian freshers targeting Singapore SDE, data, and product roles. Cloud, fintech, and startup stack bullets for Singapore hiring. Free check.",
+    "path": "/keywords/singapore-tech-fresher",
+    "heading": "Singapore Tech Fresher ATS Resume Keywords"
+  },
   "notFound": {
     "title": "Page Not Found | ATSCheck",
     "description": "The page you requested could not be found.",

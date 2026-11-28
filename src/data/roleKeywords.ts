@@ -2603,5 +2603,311 @@ categories: [
       "No specialization keywords — MBA resumes must reflect the target function (Consulting / Finance / Marketing) consistently throughout.",
       "Listing MBA GPA without case competition wins, live project outcomes, or leadership roles that signal readiness for analyst-level responsibility."
     ]
+  },
+  fresher_resume_format: {
+    roleTitle: 'Fresher Resume Format',
+    metaDescription: 'Best fresher resume format for ATS systems. Keywords, action verbs, and formatting rules for Indian graduates targeting IT, finance, and consulting roles. Free check.',
+    overview: 'Indian fresher resumes must follow a strict ATS-compatible format: reverse-chronological single-column layout, 1-page maximum, plain section headers (Education, Projects, Skills, Internship), and no tables, columns, or graphics. ATS bots parse text top-to-bottom — formatting errors cause 100% rejection before a human ever reads it.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is the resume exactly 1 page? Freshers with 1+ pages are auto-screened down unless they have 2+ strong internships.",
+      "Does every project bullet start with a strong action verb and include a measurable outcome (users, % improvement, tech stack)?",
+      "Are skills listed as a plain comma-separated list under a 'Technical Skills' header — not in a graphical bar chart or column format?"
+    ],
+    atsFormattingAdvice: "The most common fresher ATS failure is using a two-column layout (skills column on left, experience on right). ATS bots read left-to-right, top-to-bottom — two columns become garbled. Use a single-column layout: Name → Contact → Education → Projects/Internship → Skills. No tables, no text boxes, no colour-coded skill bars.",
+    categories: [
+      {
+        categoryName: 'Core Technical Skills',
+        description: 'Programming languages and tools every IT fresher must list by domain.',
+        keywords: ['Python', 'Java', 'C++', 'JavaScript', 'SQL', 'HTML/CSS', 'React.js', 'Node.js', 'Git & GitHub', 'REST APIs', 'Linux/Bash', 'Data Structures & Algorithms']
+      },
+      {
+        categoryName: 'Projects & Internships',
+        description: 'Action verbs and outcome phrases for project bullets.',
+        keywords: ['Developed', 'Built', 'Designed', 'Implemented', 'Deployed', 'Optimized', 'Reduced latency by', 'Increased user engagement by', 'Automated', 'Integrated', 'Published on GitHub', 'Live demo at']
+      },
+      {
+        categoryName: 'Certifications & Courses',
+        description: 'High-value certifications that boost ATS score for freshers.',
+        keywords: ['AWS Cloud Practitioner', 'Google Cloud Associate', 'Meta Front-End Developer (Coursera)', 'freeCodeCamp Full Stack', 'Hackerrank Python Gold', 'LeetCode 200+ problems solved', 'NPTEL Data Science', 'Infosys Springboard']
+      },
+      {
+        categoryName: 'Soft Skills (ATS-Safe Format)',
+        description: 'Soft skills only when backed by evidence — not standalone filler.',
+        keywords: ['Led a team of 4', 'Presented to 200+ attendees', 'Mentored 10 juniors', 'Coordinated 3-week sprint', 'Won 1st at college hackathon', 'Published technical blog', 'Open source contributor (GitHub stars)']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Web App Project Bullet',
+        formula: 'Built a full-stack expense tracker using React.js and Node.js with JWT authentication, achieving 300+ active users within 2 weeks of deployment on Vercel.',
+        explanation: 'Demonstrates full-stack competency, tech stack specificity, and real usage traction — all within a single concise bullet.'
+      },
+      {
+        title: 'College Internship Achievement',
+        formula: 'Automated daily sales report generation for a 50-employee SME using Python and Google Sheets API, reducing manual reporting effort by 3 hours/day.',
+        explanation: 'Even a small internship becomes impactful when quantified with hours saved and business context.'
+      }
+    ],
+    commonMistakes: [
+      "Using a two-column layout — ATS bots garble multi-column resumes. Use a single-column format only.",
+      "Listing skills as graphical bars or pie charts — these are images and ATS bots cannot read them. Use plain text lists.",
+      "Writing project bullets as descriptions ('This project does X') instead of achievement bullets starting with action verbs and measurable outcomes."
+    ]
+  },
+  entry_level_software_engineer: {
+    roleTitle: 'Entry Level Software Engineer',
+    metaDescription: 'Top ATS resume keywords for entry-level software engineers. Java, Python, DSA, system design, and internship bullet formulas for campus hiring. Free ATS scan.',
+    overview: 'Entry-level SWE ATS systems at FAANG, product startups, and Indian MNCs filter specifically for verified technical depth: DSA problem-solving volume (LeetCode count), internship impact bullets, full-stack project deployments, and competitive programming rankings. Generic skill lists are discarded — specificity wins.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is LeetCode/Codeforces/HackerRank rating or problem-solving volume explicitly mentioned (e.g., 'LeetCode: 300+ problems, Knight rating')?",
+      "Does every project or internship bullet have a live URL, GitHub link, or measurable user/performance metric?",
+      "Are system design keywords (REST API, microservices, caching, database indexing) mentioned even at a basic level for SDE-2 aspirants?"
+    ],
+    atsFormattingAdvice: "Entry-level SWE resumes should be strictly 1 page. Lead with Education (if CGPA ≥ 7.5) or a Projects section. Avoid an Objective statement — replace with a 2-line 'Technical Profile' that lists your strongest stack and highest achievement. Skills section must list languages, frameworks, databases, and tools in separate lines — not one giant comma-separated paragraph.",
+    categories: [
+      {
+        categoryName: 'Languages & Core CS',
+        description: 'Programming languages and CS fundamentals for SWE roles.',
+        keywords: ['Java', 'Python', 'C++', 'JavaScript / TypeScript', 'Data Structures & Algorithms', 'Operating Systems', 'Computer Networks', 'DBMS & SQL', 'Object-Oriented Programming', 'System Design Basics', 'Complexity Analysis (Big-O)']
+      },
+      {
+        categoryName: 'Frameworks & Tools',
+        description: 'Full-stack and backend frameworks in demand for entry-level hiring.',
+        keywords: ['React.js', 'Node.js / Express', 'Spring Boot', 'Django / Flask', 'REST & GraphQL APIs', 'PostgreSQL / MySQL', 'MongoDB', 'Redis (caching)', 'Docker', 'Git & CI/CD (GitHub Actions)', 'AWS / GCP basics']
+      },
+      {
+        categoryName: 'Competitive Programming',
+        description: 'Competitive programming credentials that bypass ATS and impress screeners.',
+        keywords: ['LeetCode Knight / Guardian', 'Codeforces Specialist+', 'Google Kickstart participant', 'ICPC Regional qualifier', 'CodeChef 4-star+', 'HackerRank Gold (Problem Solving)', '300+ LeetCode problems solved', 'CodeNation finalist']
+      },
+      {
+        categoryName: 'Internship & Project Impact',
+        description: 'Bullet formula keywords for quantifying internship and project results.',
+        keywords: ['Reduced API latency by 40%', 'Served 10,000 DAU', 'Deployed to production', 'Automated 500+ test cases', 'Reduced build time by 60%', 'Merged 15 PRs', 'Open source contributions', 'Scaled to 1M+ requests/day']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Internship Performance Bullet',
+        formula: 'Optimized a critical SQL query in the billing microservice at XYZ Corp (internship), reducing average response time from 1.8s to 240ms and cutting monthly cloud costs by $600.',
+        explanation: 'Pairs a specific technical action (SQL optimization) with a before/after metric and business cost impact — the gold standard for entry-level SWE bullets.'
+      },
+      {
+        title: 'Side Project Achievement',
+        formula: 'Built a URL shortener SaaS (React + Node.js + Redis) handling 50,000 redirects/month, deployed on AWS EC2 with a custom domain, 200+ GitHub stars.',
+        explanation: 'Side project becomes credible with scale metrics (50k/month), architecture specifics (Redis for caching), and community validation (GitHub stars).'
+      }
+    ],
+    commonMistakes: [
+      "Listing skill names without depth signals — 'Python' alone is weak; 'Python (3+ years, FastAPI, pandas, NumPy, 150+ LeetCode problems)' is strong.",
+      "No live links — entry-level candidates must offset lack of work experience with live project URLs, GitHub profiles, and competitive programming profiles.",
+      "Applying with a 2-page resume as a fresher — this signals poor judgment to recruiters and breaks most ATS 1-page filters."
+    ]
+  },
+  resume_keywords_no_experience: {
+    roleTitle: 'Resume Keywords With No Experience',
+    metaDescription: 'How to write ATS resume keywords with zero work experience. Projects, certifications, internships, and coursework bullet formulas for freshers. Free ATS checker.',
+    overview: 'Zero work experience does NOT mean a weak ATS resume. ATS systems evaluate keyword density and evidence of skills — which can come from academic projects, open source, freelance work, certifications, and coursework. The goal is to substitute "Experience" evidence with "Applied Skills" evidence, using the same quantified bullet formula.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is every project or coursework bullet quantified — number of users, GitHub stars, accuracy %, performance gain, or scope (team size, duration)?",
+      "Are certifications from recognized platforms listed (Coursera, AWS, Google, Microsoft, LinkedIn Learning) with completion year?",
+      "Does the resume include a GitHub profile URL and/or a portfolio site link above the fold (in the header contact section)?"
+    ],
+    atsFormattingAdvice: "With no experience, your section order matters enormously for ATS keyword density: (1) Education, (2) Projects, (3) Certifications, (4) Skills, (5) Extracurriculars. Never put Skills first — ATS systems weight keywords higher when they appear in context (project/experience bullets) vs. a standalone skills list. Lead your strongest project as the top item.",
+    categories: [
+      {
+        categoryName: 'Academic Projects',
+        description: 'Keywords for making academic and capstone projects ATS-ready.',
+        keywords: ['Final Year Project', 'Capstone Project', 'Research Project', 'IEEE Publication', 'Thesis', 'Lab Implementation', 'Prototype', 'Proof of Concept (PoC)', 'GitHub Repository', 'Live Demo URL', 'Technical Documentation']
+      },
+      {
+        categoryName: 'Certifications (No-Experience Boosters)',
+        description: 'Certifications that signal skill without work experience.',
+        keywords: ['AWS Certified Cloud Practitioner', 'Google IT Support (Coursera)', 'Meta Front-End Developer', 'IBM Data Science Professional', 'Microsoft Azure Fundamentals (AZ-900)', 'Google Data Analytics', 'Cisco CCNA (Networking)', 'TCS iON Career Edge']
+      },
+      {
+        categoryName: 'Freelance & Volunteer Work',
+        description: 'Non-traditional experience that counts as ATS keywords.',
+        keywords: ['Freelance Web Developer', 'Upwork / Fiverr Profile', 'Open Source Contributor', 'Hackathon Winner', 'Technical Blog Author (Medium / Dev.to)', 'Community Teaching Assistant', 'NGO Tech Volunteer', 'College Tech Fest Organizer']
+      },
+      {
+        categoryName: 'Coursework as Evidence',
+        description: 'Relevant coursework keywords to list when no internship exists.',
+        keywords: ['Relevant Coursework:', 'Data Structures & Algorithms', 'Database Management Systems', 'Machine Learning (Andrew Ng — Coursera)', 'Operating Systems', 'Software Engineering', 'Computer Networks', 'Web Development Bootcamp', 'Statistics & Probability']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Academic Project Bullet (No Experience)',
+        formula: 'Developed a machine learning model for plant disease detection (CNN, TensorFlow) as a final year project, achieving 94.2% accuracy on a 10,000-image dataset — presented at ICETCS 2025 conference.',
+        explanation: 'Academic project becomes professional-grade with accuracy metrics, dataset scale, tech stack specificity, and a public validation event (conference).'
+      },
+      {
+        title: 'Freelance / Side Project Bullet',
+        formula: 'Delivered 3 freelance WordPress sites for local SMEs via Upwork (5-star rated, $600 earned), implementing WooCommerce and SEO optimization that increased one client\'s organic traffic by 180%.',
+        explanation: 'Even small freelance income, when quantified (dollar amount, star rating, client outcome), reads as real professional experience to ATS systems.'
+      }
+    ],
+    commonMistakes: [
+      "Listing 'No experience' as a section header or leaving the experience section blank — delete the section entirely and replace with 'Projects' or 'Academic Work'.",
+      "Adding skills you cannot demonstrate — if you list Python but have no Python project, GitHub repo, or certification, ATS will rank you low when job description Python keywords are weighted.",
+      "Ignoring certifications — AWS Cloud Practitioner (free tier exam) or Google IT Support (Coursera, ~$50) adds 3-4 high-value ATS keywords that candidates with real experience also carry."
+    ]
+  },
+  canada_sde_fresher: {
+    roleTitle: 'Canada SDE Fresher',
+    metaDescription: 'ATS resume keywords for Indian freshers targeting Canada SDE roles. Cloud, full-stack, and distributed systems keywords for Canadian tech hiring. Free ATS check.',
+    overview: 'Canadian tech hiring (Toronto, Vancouver, Waterloo tech corridor) uses Workday, Greenhouse, and Lever ATS systems — all heavily weighted toward cloud-native, distributed systems, and agile delivery keywords. Indian freshers applying for Canadian SDE roles must bridge the Indian academic context with Canadian workplace culture signals: team collaboration, agile sprints, accessibility compliance, and bilingual environment awareness.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume mention cloud provider experience (AWS / GCP / Azure) — Canadian tech roles almost universally require cloud basics even at entry level?",
+      "Are agile/scrum keywords present (Sprint planning, Jira, Retrospectives, Kanban) — Canadian dev teams are agile-first?",
+      "Is Canadian work authorization status clearly mentioned? (Study Permit / Post-Graduate Work Permit / Open Work Permit / Citizen / PR) — missing this causes immediate ATS flag."
+    ],
+    atsFormattingAdvice: "Canadian resumes do NOT include photo, date of birth, or marital status — these are legally restricted and including them triggers bias-rejection filters at progressive Canadian employers. Use a clean reverse-chronological format with the city of your Canadian institution prominently listed. If you studied in Canada, your university name is a strong signal — list it as 'University of Waterloo, Waterloo, ON' not just 'UWaterloo'.",
+    categories: [
+      {
+        categoryName: 'Cloud & Infrastructure',
+        description: 'Cloud-native skills prioritized by Canadian tech hiring.',
+        keywords: ['AWS (EC2, S3, Lambda, RDS)', 'Google Cloud Platform (GKE, BigQuery)', 'Microsoft Azure (AZ-900 certified)', 'Docker & Kubernetes', 'Terraform (IaC)', 'CI/CD Pipelines (GitHub Actions, Jenkins)', 'Serverless Architecture', 'Cloud Cost Optimization']
+      },
+      {
+        categoryName: 'Full-Stack & Backend',
+        description: 'Full-stack technologies dominant in Canadian product companies.',
+        keywords: ['TypeScript / JavaScript (ES6+)', 'React.js / Next.js', 'Node.js / Express', 'Python (FastAPI / Django)', 'Go (Golang basics)', 'PostgreSQL / MySQL', 'MongoDB / DynamoDB', 'GraphQL APIs', 'Microservices', 'Event-Driven Architecture (Kafka)']
+      },
+      {
+        categoryName: 'Agile & Collaboration',
+        description: 'Workplace culture signals valued in Canadian engineering teams.',
+        keywords: ['Agile / Scrum methodology', 'Jira & Confluence', 'Sprint planning & retrospectives', 'Code review (GitHub PRs)', 'Pair programming', 'Technical documentation', 'Cross-functional collaboration', 'Accessibility (WCAG 2.1)']
+      },
+      {
+        categoryName: 'Canadian Market Signals',
+        description: 'Keywords that signal Canadian market awareness.',
+        keywords: ['Post-Graduate Work Permit (PGWP)', 'Co-op experience', 'University of Waterloo / UofT / UBC', 'Canadian equivalent projects', 'Open-source contributions (Canadian communities)', 'Hackathons (DeltaHacks, QHacks, nwHacks)', 'OSAP / WES credential evaluation']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Co-op / Internship Achievement (Canadian Context)',
+        formula: 'During a 4-month Shopify co-op term, refactored the checkout service\'s Redis caching layer (Node.js), reducing average cart-load latency by 310ms and contributing to a 2.1% Black Friday conversion rate improvement.',
+        explanation: 'Canadian employers heavily weight co-op experience. Business impact (conversion rate) + technical specificity (Redis, Node.js) + Canadian company name = top-tier entry-level bullet.'
+      },
+      {
+        title: 'Cloud Project for Canadian Market',
+        formula: 'Deployed a serverless expense-splitting app (AWS Lambda + DynamoDB + React Native) handling 5,000 monthly active users across Canada and India, with PIPEDA-compliant data storage in the ca-central-1 region.',
+        explanation: 'Referencing Canadian privacy law (PIPEDA) and AWS Canadian region shows domain awareness that differentiates Indian freshers from generic global applicants.'
+      }
+    ],
+    commonMistakes: [
+      "Including a photo on a Canadian resume — this triggers discrimination filters at large Canadian employers and signals unfamiliarity with Canadian workplace norms.",
+      "No cloud experience — almost every Canadian SDE job description lists AWS/GCP/Azure as required or nice-to-have. Build even a beginner cloud project before applying.",
+      "Omitting Canadian work authorization status — without PGWP or open permit mention, ATS systems at smaller companies may auto-reject international applicants."
+    ]
+  },
+  uk_graduate_resume: {
+    roleTitle: 'UK Graduate Resume',
+    metaDescription: 'ATS resume keywords for UK graduate tech and business roles. Python, cloud, fintech, and consulting bullets tailored to British graduate hiring. Free resume check.',
+    overview: 'UK graduate hiring operates on a "competency + commercial awareness" model: ATS systems at Deloitte, Goldman Sachs, Accenture, and UK tech scale-ups filter for specific competency framework keywords (STAR method evidence) alongside technical depth. Fintech is particularly dominant in London — Revolut, Monzo, Wise, and Lloyds Bank all hire Indian international graduates in large volumes.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is 'commercial awareness' demonstrated through any bullet (market research, business impact, revenue contribution, cost savings)?",
+      "Does the resume reference UK-relevant experience (UK university, UK placement year, UK society leadership)?",
+      "Is UK work authorization status mentioned? (Graduate Route visa / Skilled Worker visa / British national / Pre-settled/settled status)"
+    ],
+    atsFormattingAdvice: "UK CVs (they call it a CV, not resume) are typically 1-2 pages for graduates. Unlike the US, a 2-page UK graduate CV is acceptable if you have a placement year. Use a clean Arial or Calibri font, A4 page size, and include a personal statement (2-3 lines) at the top summarising your target role and strongest credential. Do NOT include a photo — same as Canada, UK equality law discourages this.",
+    categories: [
+      {
+        categoryName: 'Tech & Engineering (UK Fintech Focus)',
+        description: 'Technical skills prioritized by UK fintech and tech scale-ups.',
+        keywords: ['Python (pandas, NumPy, FastAPI)', 'Java / Kotlin', 'React.js / TypeScript', 'SQL & NoSQL databases', 'AWS / GCP certified', 'Docker & Kubernetes', 'REST APIs & microservices', 'Apache Kafka', 'Open Banking API (PSD2)', 'Terraform', 'CI/CD pipelines']
+      },
+      {
+        categoryName: 'Consulting & Business',
+        description: 'Keywords for UK graduate consulting and business analyst roles.',
+        keywords: ['Commercial awareness', 'STAR method', 'Market sizing', 'Business case development', 'PowerPoint / Excel financial modelling', 'Client-facing communication', 'Case study analysis', 'McKinsey / BCG problem-solving frameworks', 'ESG and sustainability reporting', 'UK regulatory environment (FCA, PRA)']
+      },
+      {
+        categoryName: 'UK Academic & Extracurricular Signals',
+        description: 'UK-specific credentials that boost ATS ranking.',
+        keywords: ['Russell Group university (Oxbridge, Imperial, UCL, LSE, Warwick)', 'Industrial Placement Year', 'Year in Industry (YiI)', 'Target university society (Investment Society, Tech Society)', 'UK hackathon (HackKing\'s, Hack the Burgh)', 'UK scholarship (Chevening, Commonwealth)', 'First-class / 2:1 degree classification']
+      },
+      {
+        categoryName: 'Work Authorization & Mobility',
+        description: 'UK visa and mobility signals for international graduates.',
+        keywords: ['UK Graduate Route visa (2-year)', 'Skilled Worker visa sponsorship eligible', 'London-based', 'Willing to relocate within UK', 'British national', 'Right to work in UK']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'UK Placement Year Achievement',
+        formula: 'During a 12-month placement at Barclays (London), built a Python-based risk flagging microservice integrated with the core banking ledger, processing 2M+ daily transactions with 99.98% uptime and reducing manual review workload by 40%.',
+        explanation: 'UK placement years are highly valued. Financial sector context (Barclays, risk flagging) + system scale (2M transactions) + reliability metric (uptime) = standout entry-level bullet.'
+      },
+      {
+        title: 'UK Consulting / Case Competition',
+        formula: 'Led a 4-person team at a National Deloitte Case Challenge, delivering a market-entry strategy for an FMCG brand expanding into South Asian markets, winning regional runner-up among 120+ teams.',
+        explanation: 'UK consulting recruiters scan for case competition experience. Named employer (Deloitte), competitive scope (120+ teams), and business domain (market entry) all hit ATS filters.'
+      }
+    ],
+    commonMistakes: [
+      "Using 'resume' instead of 'CV' in the document header — signals unfamiliarity with UK hiring conventions to human reviewers (ATS doesn't care, but recruiters notice).",
+      "No commercial awareness evidence — UK graduate recruiters (especially consulting, banking, and Big 4) filter for 'commercial awareness' as a mandatory competency. Add one bullet per role showing business impact.",
+      "Submitting a US-formatted 1-page resume for UK roles that expect 1-2 pages — UK hiring managers reading a 1-page CV from a candidate with a placement year assume they have nothing to show."
+    ]
+  },
+  singapore_tech_fresher: {
+    roleTitle: 'Singapore Tech Fresher',
+    metaDescription: 'ATS resume keywords for Indian freshers targeting Singapore SDE, data, and product roles. Cloud, fintech, and startup stack bullets for Singapore hiring. Free check.',
+    overview: 'Singapore\'s tech ecosystem (Southeast Asia\'s Silicon Valley) is dominated by fintech (Grab, Sea, Revolut APAC), banking tech (DBS, OCBC, Citibank APAC), and global MNC hubs (Google, Meta, Bytedance APAC). Indian freshers target Singapore via Employment Pass sponsorship, NUS/NTU alumni networks, and IIT/IIM-to-Singapore MNC pipelines. ATS systems here heavily weight cloud-native skills, Python/Go for backend, and bilingual capability (English + regional language).',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is Singapore or APAC work eligibility mentioned? (Employment Pass eligible, Dependant's Pass, Singapore PR application in progress)",
+      "Does the resume include APAC-relevant projects or context — not just US/EU-centric examples?",
+      "Are fintech-specific keywords present? Singapore is Asia's fintech capital — payment systems, digital wallets, and open banking are core hiring areas."
+    ],
+    atsFormattingAdvice: "Singapore resumes follow a hybrid UK/US format: 1 page for freshers, 2 pages for 2+ years experience. Unlike India, Singaporean ATS systems at large banks (DBS, OCBC) expect a 'Professional Summary' at the top. Photos are optional (more acceptable than in UK/Canada, but not required). Use Singapore English spelling (colour, optimise — not color, optimize) if applying to government-linked companies (GLCs).",
+    categories: [
+      {
+        categoryName: 'Fintech & Banking Tech',
+        description: 'Keywords for Singapore fintech and banking technology roles.',
+        keywords: ['Payment Gateway Integration (Stripe, PayNow, GrabPay)', 'Open Banking API', 'Know Your Customer (KYC) Automation', 'Anti-Money Laundering (AML) systems', 'Digital Wallet (e-wallet)', 'Blockchain (Hyperledger / Ethereum basics)', 'Core Banking Systems', 'MAS regulatory compliance awareness', 'Real-time payment systems (FAST, PayNow, NETS)']
+      },
+      {
+        categoryName: 'Cloud & Backend (APAC Stack)',
+        description: 'Cloud and backend technologies dominant in Singapore tech companies.',
+        keywords: ['AWS (ap-southeast-1 region experience)', 'Google Cloud Platform', 'Go (Golang)', 'Python (FastAPI, Django)', 'Java (Spring Boot)', 'Kubernetes & Docker', 'Apache Kafka (event streaming)', 'Redis', 'PostgreSQL / Aurora', 'gRPC / Protocol Buffers', 'Terraform', 'CI/CD (Jenkins, GitLab)']
+      },
+      {
+        categoryName: 'Data & ML (Grab / Sea Stack)',
+        description: 'Data engineering and ML keywords for Grab, Sea, Shopee, and similar companies.',
+        keywords: ['Apache Spark', 'Hadoop / Hive', 'Airflow (data pipelines)', 'dbt (data build tool)', 'BigQuery / Redshift', 'MLflow (experiment tracking)', 'Python (pandas, scikit-learn, XGBoost)', 'A/B Testing frameworks', 'Feature engineering', 'Recommendation systems', 'Fraud detection ML models']
+      },
+      {
+        categoryName: 'Singapore Market Signals',
+        description: 'Singapore-specific credentials and signals for ATS and recruiters.',
+        keywords: ['Employment Pass (EP) eligible', 'NUS / NTU alumni', 'IIT to Singapore pipeline', 'APAC market experience', 'Mandarin / Tamil proficiency (bonus for client-facing)', 'Smart Nation Singapore initiative awareness', 'GovTech Singapore', 'Singapore Fintech Festival (SFF) participant']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Singapore Fintech Internship Achievement',
+        formula: 'Interned at Grab Financial Group (Singapore), building a real-time transaction fraud-scoring microservice (Python + FastAPI + Redis) that processed 800K daily payment events with <50ms p99 latency, flagging 3.2% of transactions for manual review.',
+        explanation: 'Grab is Singapore\'s most recognized tech employer. Payment domain (fraud scoring) + performance SLA (p99 latency) + scale (800K events/day) = benchmark entry-level bullet for APAC fintech.'
+      },
+      {
+        title: 'APAC Data Pipeline Project',
+        formula: 'Designed a multi-region data pipeline on AWS ap-southeast-1 using Apache Kafka + Spark Streaming + S3, ingesting 5M daily e-commerce events across 6 SEA countries with end-to-end latency under 90 seconds.',
+        explanation: 'Regional specificity (ap-southeast-1, 6 SEA countries) signals APAC domain awareness — a differentiator that generic Indian fresher resumes miss.'
+      }
+    ],
+    commonMistakes: [
+      "Submitting a purely India-centric resume (TCS/Infosys project contexts) to Singapore employers — localize at least 1-2 bullets to reference APAC markets, SEA customer context, or Singapore-relevant tech stacks.",
+      "No Employment Pass mention — Singapore companies must file MOM (Ministry of Manpower) EP applications for foreign hires. Failing to mention eligibility or willingness creates friction in recruiter shortlisting.",
+      "Missing fintech or banking tech keywords for Singapore banking-tech roles (DBS, OCBC, Citibank APAC) — Singapore's highest-paying fresher roles are in banking tech, not pure startups."
+    ]
   }
 };
