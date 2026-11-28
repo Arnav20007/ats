@@ -337,13 +337,13 @@
   },
   "keywords_mba_fresher_resume": {
     "title": "MBA Fresher Resume Keywords & ATS Checklist | ATSCheck",
-    "description": "Essential MBA fresher ATS resume keywords for consulting, finance, and operations roles. Strategy, analytics, leadership bullets and formatting guide. Free ATS check.",
+    "description": "Essential MBA fresher ATS resume keywords for consulting, finance, and operations roles. Strategy, analytics, and leadership bullets. Free ATS check.",
     "path": "/keywords/mba-fresher-resume",
     "heading": "MBA Fresher ATS Resume Keywords"
   },
   "keywords_fresher_resume_format": {
     "title": "Fresher Resume Format: ATS Keywords & Guide | ATSCheck",
-    "description": "Best fresher resume format for ATS systems. Keywords, action verbs, and formatting rules for Indian graduates targeting IT, finance, and consulting roles. Free check.",
+    "description": "Best fresher resume format for ATS systems. Keywords, action verbs, and formatting rules for Indian graduates in IT, finance, and consulting. Free check.",
     "path": "/keywords/fresher-resume-format",
     "heading": "Fresher Resume Format — ATS Keywords & Guide"
   },
@@ -376,6 +376,96 @@
     "description": "ATS resume keywords for Indian freshers targeting Singapore SDE, data, and product roles. Cloud, fintech, and startup stack bullets for Singapore hiring. Free check.",
     "path": "/keywords/singapore-tech-fresher",
     "heading": "Singapore Tech Fresher ATS Resume Keywords"
+  },
+  "keywords_canva_resume_ats_friendly": {
+    "title": "Is Canva Resume ATS Friendly? Free ATS Check | ATSCheck",
+    "description": "Test if your Canva resume passes ATS parsers. Fix multi-column, text-box, and SVG export errors that hide your skills from recruiters. Check free now.",
+    "path": "/keywords/canva-resume-ats-friendly",
+    "heading": "Is a Canva Resume ATS Friendly? Parser Test & Fixes"
+  },
+  "keywords_resume_objective_for_fresher": {
+    "title": "Resume Objective for Freshers: ATS Examples | ATSCheck",
+    "description": "Copy ATS-friendly resume objective examples for freshers in IT, finance, and management. Replace generic filler with keyword-rich summaries. Test free.",
+    "path": "/keywords/resume-objective-for-fresher",
+    "heading": "ATS Resume Objective Examples for Freshers"
+  },
+  "keywords_action_verbs_for_resume": {
+    "title": "Action Verbs for Resume: 100+ ATS Power Words | ATSCheck",
+    "description": "Boost your ATS resume score with 100+ strong action verbs for software, data, product, and fresher roles. Includes X-Y-Z bullet templates. Scan free now.",
+    "path": "/keywords/action-verbs-for-resume",
+    "heading": "Top ATS Action Verbs & Power Words for Resumes"
+  },
+  "keywords_how_to_check_ats_score": {
+    "title": "How to Check ATS Score of Resume Free (2026) | ATSCheck",
+    "description": "Learn how to check your resume ATS score in 30 seconds without signing up. Audit PDF parsing, section headers, and job keyword match. Try free today.",
+    "path": "/keywords/how-to-check-ats-score",
+    "heading": "How to Check Your Resume ATS Score for Free"
+  },
+  "keywords_free_ats_resume_checker_no_login": {
+    "title": "Free ATS Resume Checker No Login Required | ATSCheck",
+    "description": "Run an instant ATS resume check with zero sign-up, zero paywall, and 100% browser privacy. Audit formatting and job-description keyword match free now.",
+    "path": "/keywords/free-ats-resume-checker-no-login",
+    "heading": "Free ATS Resume Checker With No Login Required"
+  },
+  "keywords_jobscan_alternative": {
+    "title": "Free Jobscan Alternative: ATS Resume Checker | ATSCheck",
+    "description": "Compare ATSCheck as a free Jobscan alternative with unlimited browser-based resume scans, keyword matching, and no account lock-in. Test your CV free.",
+    "path": "/keywords/jobscan-alternative",
+    "heading": "Free Jobscan Alternative for ATS Resume Checking"
+  },
+  "keywords_zety_alternative": {
+    "title": "Free Zety Alternative: No Paywall PDF Export | ATSCheck",
+    "description": "Switch to a free Zety alternative with instant PDF resume export, single-column ATS templates, and zero surprise paywalls or subscriptions. Build free.",
+    "path": "/keywords/zety-alternative",
+    "heading": "Free Zety Alternative Without PDF Paywalls"
+  },
+  "keywords_ece_fresher_resume": {
+    "title": "ECE Fresher Resume Keywords & ATS Checklist | ATSCheck",
+    "description": "Optimize your ECE fresher resume with Embedded C, VLSI, Verilog, IoT, and IT switch ATS keywords. Includes campus project bullets. Check resume free.",
+    "path": "/keywords/ece-fresher-resume",
+    "heading": "ECE Fresher ATS Resume Keywords & Checklist"
+  },
+  "keywords_mechanical_engineer_fresher": {
+    "title": "Mechanical Engineer Fresher Resume Keywords | ATSCheck",
+    "description": "Add must-have mechanical engineer fresher ATS keywords like AutoCAD, SolidWorks, ANSYS, GD&T, and Lean manufacturing bullets. Audit your resume free.",
+    "path": "/keywords/mechanical-engineer-fresher",
+    "heading": "Mechanical Engineer Fresher ATS Resume Keywords"
+  },
+  "keywords_bcom_fresher_resume": {
+    "title": "B.Com Fresher Resume Keywords & ATS Format | ATSCheck",
+    "description": "Build a winning B.Com fresher resume with Tally Prime, GST filing, Advanced Excel, financial accounting, and Big 4 audit ATS keywords. Test free now.",
+    "path": "/keywords/bcom-fresher-resume",
+    "heading": "B.Com Fresher ATS Resume Keywords & Format"
+  },
+  "keywords_bba_fresher_resume": {
+    "title": "BBA Fresher Resume Keywords & ATS Checklist | ATSCheck",
+    "description": "Target BBA fresher ATS resume keywords for marketing, HR, sales, and operations roles. Includes internship metrics and clean format rules. Check free.",
+    "path": "/keywords/bba-fresher-resume",
+    "heading": "BBA Fresher ATS Resume Keywords & Checklist"
+  },
+  "keywords_uae_job_resume_ats": {
+    "title": "UAE Job Resume Format & ATS Keywords (2026) | ATSCheck",
+    "description": "Format your UAE job resume for Dubai and Abu Dhabi ATS systems. Includes visa status rules, Gulf-market keywords, and clean layout tips. Scan free.",
+    "path": "/keywords/uae-job-resume-ats",
+    "heading": "UAE Job Resume Format & ATS Keywords"
+  },
+  "keywords_dubai_tech_fresher": {
+    "title": "Dubai Tech Fresher Resume Keywords & Format | ATSCheck",
+    "description": "Land interviews in Dubai with tech fresher ATS keywords for Careem, Noon, Talabat, and DIFC fintech roles. Clean single-column guide. Check CV free.",
+    "path": "/keywords/dubai-tech-fresher",
+    "heading": "Dubai Tech Fresher ATS Resume Keywords"
+  },
+  "keywords_germany_english_tech_cv": {
+    "title": "Germany English Tech CV Format & ATS Guide | ATSCheck",
+    "description": "Prepare an English tech CV for Germany and Chancenkarte jobs. Covers German ATS rules, cloud & backend keywords, and EU Blue Card tips. Test CV free.",
+    "path": "/keywords/germany-english-tech-cv",
+    "heading": "Germany English Tech CV Format & ATS Keywords"
+  },
+  "keywords_jpmorgan_software_engineer_resume": {
+    "title": "JPMorgan Software Engineer Resume Keywords | ATSCheck",
+    "description": "Target JPMorgan Chase software engineer ATS keywords: Java, Spring Boot, microservices, Kafka, AWS, and fintech scale metrics. Check your resume free.",
+    "path": "/keywords/jpmorgan-software-engineer-resume",
+    "heading": "JPMorgan Software Engineer ATS Resume Keywords"
   },
   "notFound": {
     "title": "Page Not Found | ATSCheck",

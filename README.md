@@ -16,7 +16,9 @@
 - ✍️ **Resume Bullet Point Rewriter**: [https://atscheck.tech/rewriter](https://atscheck.tech/rewriter)
 - 📋 **Resume PDF Formatting Review**: [https://atscheck.tech/audit](https://atscheck.tech/audit)
 - 🎓 **Free ATS Resume Templates**: [https://atscheck.tech/templates](https://atscheck.tech/templates)
-- 🔑 **Role Keywords Directory (36 Guides)**: [https://atscheck.tech/keywords](https://atscheck.tech/keywords)
+- 🔑 **Role Keywords Directory (60+ Guides)**: [https://atscheck.tech/keywords](https://atscheck.tech/keywords)
+- 🚀 **Featured on Product Hunt**: [ATSCheck on Product Hunt](https://www.producthunt.com/products/free-ats-resume-checker-and-job-match)
+- 🌐 **Peerlist Showcase**: [ATSCheck on Peerlist](https://peerlist.io/arnavsin1221/project/free-ats-resume-checker--job-match)
 - 📦 **Source Code Repository**: [https://github.com/Arnav20007/ats](https://github.com/Arnav20007/ats)
 
 ---

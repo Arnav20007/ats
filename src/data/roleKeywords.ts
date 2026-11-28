@@ -2909,5 +2909,770 @@ categories: [
       "No Employment Pass mention — Singapore companies must file MOM (Ministry of Manpower) EP applications for foreign hires. Failing to mention eligibility or willingness creates friction in recruiter shortlisting.",
       "Missing fintech or banking tech keywords for Singapore banking-tech roles (DBS, OCBC, Citibank APAC) — Singapore's highest-paying fresher roles are in banking tech, not pure startups."
     ]
+  },
+  canva_resume_ats_friendly: {
+    roleTitle: 'Canva Resume ATS Friendly',
+    metaDescription: 'Test if your Canva resume passes ATS parsers. Fix multi-column, text-box, and SVG export errors that hide your skills from recruiters. Check free now.',
+    overview: 'Most Canva resumes fail Applicant Tracking Systems (ATS) because Canva places text inside floating vector boxes, multi-column sidebars, and graphic skill bars. When Workday, Greenhouse, or Taleo parses a Canva PDF, reading order scrambles or skills disappear completely. You can verify if your Canva PDF actually extracts clean text in seconds.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "When you copy-paste text from your Canva PDF into Notepad, does it paste in logical top-to-bottom order without jumbled columns?",
+      "Are all section headings (Education, Experience, Skills) standard plain text instead of SVG icons or banner shapes?",
+      "Did you remove graphical star ratings, progress bars, and circular skill charts that ATS parsers read as blank space?"
+    ],
+    atsFormattingAdvice: "If you used a 2-column Canva resume template, export your content into a clean single-column Word, Google Docs, or ATSCheck template before applying to corporate portals. Keep Canva designs only for direct email or portfolio hand-offs.",
+    categories: [
+      {
+        categoryName: 'Canva ATS Parsing Risks',
+        description: 'Layout elements in Canva that break automated resume parsers.',
+        keywords: ['Multi-Column Sidebar', 'Floating Text Boxes', 'SVG Vector Text', 'Skill Progress Bars', 'Icon-Based Contact Info', 'Header Banner Graphics', 'Embedded Fonts', 'PDF Print vs PDF Standard']
+      },
+      {
+        categoryName: 'ATS-Safe Replacements',
+        description: 'Clean structural elements that pass Workday, Lever, and Greenhouse.',
+        keywords: ['Single-Column Layout', 'Standard Section Headers', 'Plain Text Bullet Points', 'Selectable PDF Text Layer', 'Reverse-Chronological Order', 'Standard Fonts (Calibri / Inter / Arial)', 'Clickable Hyperlinks', '1-Inch / 0.5-Inch Margins']
+      },
+      {
+        categoryName: 'High-Impact Resume Sections',
+        description: 'Standard headers recognized by every major enterprise ATS.',
+        keywords: ['Summary', 'Technical Skills', 'Work Experience', 'Projects', 'Education', 'Certifications', 'Achievements']
+      },
+      {
+        categoryName: 'Verification Metrics',
+        description: 'Checks to run before submitting any PDF to a job portal.',
+        keywords: ['Text Extraction Test', 'Keyword Match Rate', 'Reading Order Check', 'Zero-Image Text Verification', 'File Size Under 2MB']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Fixing a Canva Bullet for ATS Readability',
+        formula: 'Converted a 2-column Canva resume into a single-column ATS layout with quantified React.js and Node.js project metrics, increasing recruiter callback rate from 2% to 18% across 50 applications.',
+        explanation: 'Shows why clean plain-text parsing paired with quantified engineering metrics outperforms decorative templates.'
+      },
+      {
+        title: 'Replacing Graphic Skill Bars With Keywords',
+        formula: 'Replaced visual 4/5 Python and SQL skill bars with a categorized Technical Skills line and 3 project bullets demonstrating PostgreSQL query optimization by 45%.',
+        explanation: 'ATS bots cannot read star ratings; explicit tool names and measurable outcomes index directly into recruiter search.'
+      }
+    ],
+    commonMistakes: [
+      "Assuming a PDF looks the same to an ATS bot as it does to human eyes — floating Canva boxes often parse out of order.",
+      "Using icons instead of labels for Phone, Email, LinkedIn, and GitHub — parsers miss contact info when icons replace text.",
+      "Exporting Canva as 'PDF Print' with flattened layers or outlined text instead of selectable text."
+    ]
+  },
+  resume_objective_for_fresher: {
+    roleTitle: 'Resume Objective for Fresher',
+    metaDescription: 'Copy ATS-friendly resume objective examples for freshers in IT, finance, and management. Replace generic filler with keyword-rich summaries. Test free.',
+    overview: 'Old-school resume objectives like "Seeking a challenging role in a reputed organization" waste valuable top-of-page space and trigger ATS filler penalties. Modern ATS-friendly fresher objectives act as a 2-line targeted summary packed with your degree, core tech stack or domain skills, and one concrete project or internship proof point.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does your 2-line objective name the exact target role (e.g., Software Engineer, Data Analyst, Financial Analyst)?",
+      "Does it include at least 3–4 hard keywords from the job description instead of generic buzzwords like 'hardworking'?",
+      "Does it mention one verifiable credential (CGPA, live project, certification, or internship outcome)?"
+    ],
+    atsFormattingAdvice: "Place your Resume Objective or Professional Summary directly under your contact header in plain paragraph text (2–3 lines max, 35–55 words). Never use first-person pronouns ('I', 'my') or clichés ('self-motivated team player').",
+    categories: [
+      {
+        categoryName: 'IT & Software Fresher Keywords',
+        description: 'High-value terms to embed in a B.Tech / BCA / MCA fresher objective.',
+        keywords: ['B.Tech Computer Science', 'Java / Python / C++', 'Data Structures & Algorithms', 'Full-Stack Web Development', 'React.js & Node.js', 'SQL & REST APIs', 'Cloud Fundamentals (AWS)', 'Git & Agile']
+      },
+      {
+        categoryName: 'Data & Analytics Objective Terms',
+        description: 'Keywords for fresher data analyst and business intelligence summaries.',
+        keywords: ['SQL Querying', 'Python (pandas, NumPy)', 'Power BI / Tableau', 'Data Cleaning & ETL', 'Statistical Analysis', 'Excel Pivot Tables', 'KPI Reporting']
+      },
+      {
+        categoryName: 'Finance & Management Terms',
+        description: 'Keywords for B.Com, BBA, and MBA fresher objectives.',
+        keywords: ['Financial Modeling', 'Tally Prime & GST', 'Market Research', 'Budget Forecasting', 'CRM & Lead Generation', 'Cross-Functional Coordination', 'Business Analytics']
+      },
+      {
+        categoryName: 'Filler Phrases to Remove',
+        description: 'Clichés that waste space and add zero ATS keyword value.',
+        keywords: ['Hardworking individual', 'Fast learner', 'Seeking a challenging role', 'Utilize my skills', 'Reputed organization', 'Team player', 'Out-of-the-box thinker']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Software Engineer Fresher Objective',
+        formula: 'B.Tech CSE graduate (8.4 CGPA) skilled in Java, Spring Boot, React.js, and SQL; built a full-stack e-commerce API serving 500+ test users and solved 250+ LeetCode DSA problems, targeting Entry-Level SDE roles.',
+        explanation: 'Packs degree, stack, project proof, and DSA metric into 35 words without a single cliché.'
+      },
+      {
+        title: 'Data Analyst Fresher Objective',
+        formula: 'Final-year B.Sc/B.Com graduate certified in Google Data Analytics, proficient in SQL, Power BI, and Python; analyzed a 100K-row retail dataset to uncover 14% margin leakage, seeking Junior Data Analyst roles.',
+        explanation: 'Combines certification, tool stack, and quantified analytical impact right at the top of the resume.'
+      }
+    ],
+    commonMistakes: [
+      "Writing vague objectives ('Looking for growth opportunities') with zero job-title or skill keywords.",
+      "Making the objective 6–8 lines long — recruiters skim the top third in 6 seconds; keep it to 2–3 lines.",
+      "Using the exact same objective for SDE, Data Analyst, and Consulting applications instead of tailoring keywords."
+    ]
+  },
+  action_verbs_for_resume: {
+    roleTitle: 'Action Verbs for Resume',
+    metaDescription: 'Boost your ATS resume score with 100+ strong action verbs for software, data, product, and fresher roles. Includes X-Y-Z bullet templates. Scan free now.',
+    overview: 'Recruiters and ATS scoring engines flag weak passive phrases like "Responsible for", "Helped with", and "Worked on". Starting every bullet point with a strong, domain-specific action verb paired with a measurable X-Y-Z metric immediately improves impact scoring and clarity.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does every bullet point across Experience and Projects start with a past-tense (or present-tense for current role) action verb?",
+      "Did you eliminate passive openers like 'Responsible for', 'Duties included', 'Worked on', and 'Assisted in'?",
+      "Is each strong verb followed by a concrete deliverable and a quantified result (%, $, time saved, users)?"
+    ],
+    atsFormattingAdvice: "Do not repeat the same action verb twice in the same role. Pair strong verbs with the Google X-Y-Z formula: Accomplished [X] as measured by [Y], by doing [Z].",
+    categories: [
+      {
+        categoryName: 'Engineering & Building Verbs',
+        description: 'High-impact verbs for software, web, mobile, and systems projects.',
+        keywords: ['Architected', 'Engineered', 'Developed', 'Implemented', 'Deployed', 'Integrated', 'Refactored', 'Automated', 'Containerized', 'Migrated', 'Scaled', 'Debugged']
+      },
+      {
+        categoryName: 'Optimization & Performance Verbs',
+        description: 'Verbs that signal measurable speed, cost, or reliability gains.',
+        keywords: ['Optimized', 'Accelerated', 'Reduced', 'Eliminated', 'Streamlined', 'Consolidated', 'Minimized', 'Enhanced', 'Benchmarked', 'Tuned']
+      },
+      {
+        categoryName: 'Data, Research & Analysis Verbs',
+        description: 'Verbs for data science, analytics, finance, and consulting bullets.',
+        keywords: ['Analyzed', 'Modeled', 'Forecasted', 'Evaluated', 'Quantified', 'Segmented', 'Audited', 'Validated', 'Synthesized', 'Visualized']
+      },
+      {
+        categoryName: 'Leadership & Product Verbs',
+        description: 'Verbs for PM, MBA, team lead, and campus leadership experience.',
+        keywords: ['Spearheaded', 'Orchestrated', 'Mentored', 'Launched', 'Prioritized', 'Negotiated', 'Coordinated', 'Delivered', 'Established', 'Presented']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Engineering Optimization Bullet',
+        formula: 'Refactored legacy REST endpoints and added Redis caching, reducing p95 API latency by 58% (from 420ms to 175ms) across 120K daily requests.',
+        explanation: 'Replaces weak "Worked on APIs" with "Refactored" + exact before/after metric.'
+      },
+      {
+        title: 'Analytics & Business Bullet',
+        formula: 'Audited 18 months of customer churn data using SQL and Power BI, identifying 3 onboarding drop-off points that helped lift 30-day retention by 11%.',
+        explanation: 'Uses "Audited" + tool stack + business outcome instead of passive "Helped with reports".'
+      }
+    ],
+    commonMistakes: [
+      "Starting 5 bullets in a row with 'Developed' or 'Created' — vary your verbs to show breadth.",
+      "Using passive filler phrases like 'Responsible for managing...' or 'Tasked with building...'.",
+      "Pairing a strong verb ('Architected') with no measurable outcome or technical specifics."
+    ]
+  },
+  how_to_check_ats_score: {
+    roleTitle: 'How to Check ATS Score',
+    metaDescription: 'Learn how to check your resume ATS score in 30 seconds without signing up. Audit PDF parsing, section headers, and job keyword match. Try free today.',
+    overview: 'Checking your resume ATS score does not require paid subscriptions or uploading your personal data to remote servers. A proper ATS check evaluates three pillars: (1) clean text extraction from your PDF or DOCX, (2) standard section structure and contact parseability, and (3) keyword overlap against the target job description.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Can your PDF text be cleanly extracted without garbled characters, merged columns, or missing sections?",
+      "Does your resume include at least 60–75% of the core technical skills and tools listed in the target job description?",
+      "Are your bullets backed by numbers, metrics, and strong action verbs rather than generic job descriptions?"
+    ],
+    atsFormattingAdvice: "Always test your resume against a real job description rather than relying on a generic score alone. Different roles (e.g., Backend Engineer vs. Data Analyst) weight completely different keywords.",
+    categories: [
+      {
+        categoryName: 'Step 1: Parseability Audit',
+        description: 'Verify machines can read every line of your PDF or DOCX file.',
+        keywords: ['PDF Text Layer', 'DOCX Compatibility', 'Single-Column Order', 'Standard Headings', 'Email & Phone Extraction', 'No Tables or Text Boxes', 'No Embedded Images']
+      },
+      {
+        categoryName: 'Step 2: Job Keyword Matching',
+        description: 'Compare resume terminology directly with the job posting.',
+        keywords: ['Hard Skills Match', 'Framework & Tool Names', 'Exact Acronym + Full Form', 'Role Title Alignment', 'Domain Terminology', 'Certification Keywords']
+      },
+      {
+        categoryName: 'Step 3: Impact & Readability',
+        description: 'Check recruiter-level quality signals after passing the bot.',
+        keywords: ['Quantified Metrics (%)', 'Dollar / Revenue Impact', 'Action Verb Openers', 'Zero Filler Phrases', '1-Page Fresher Length', '2-Page Experienced Cap']
+      },
+      {
+        categoryName: 'Supported Formats & Privacy',
+        description: 'How browser-based ATS checking protects your resume data.',
+        keywords: ['Client-Side PDF.js Parsing', 'In-Browser DOCX Extraction', 'No Account Required', 'Zero Server Upload', 'Instant Score Breakdown']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Improving ATS Score Before Applying',
+        formula: 'Audited a fresher PDF against a target SDE job description, fixed 2-column parsing errors and added 6 missing Docker/PostgreSQL keywords, raising match score from 48% to 84%.',
+        explanation: 'Demonstrates the exact two-step workflow: fix parsing structure first, then close missing keyword gaps.'
+      },
+      {
+        title: 'Acronym + Full Form Keyword Matching',
+        formula: 'Updated resume bullets to include both "Search Engine Optimization (SEO)" and "Continuous Integration / Continuous Deployment (CI/CD)" so exact-match and semantic parsers both register the skill.',
+        explanation: 'Older ATS parsers match exact strings; writing both the full term and acronym prevents false negatives.'
+      }
+    ],
+    commonMistakes: [
+      "Paying $30–$50/month just to see basic missing keywords or formatting warnings.",
+      "Stuffing white-text invisible keywords in the footer — modern ATS parsers flag and auto-reject hidden text.",
+      "Testing a scanned image PDF — if you cannot highlight text in your PDF viewer, an ATS cannot read it."
+    ]
+  },
+  free_ats_resume_checker_no_login: {
+    roleTitle: 'Free ATS Resume Checker No Login',
+    metaDescription: 'Run an instant ATS resume check with zero sign-up, zero paywall, and 100% browser privacy. Audit formatting and job-description keyword match free now.',
+    overview: 'Most resume checkers force you to create an account, verify your email, or enter a credit card before showing your ATS score. ATSCheck runs 100% inside your browser using client-side PDF and DOCX extraction — meaning zero login walls, unlimited free scans, and complete privacy for your personal contact details.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Do you want instant feedback on formatting, section headings, and metrics without creating another account?",
+      "Are you comparing your resume against multiple job descriptions in one session?",
+      "Do you prefer keeping your phone number, email, and work history out of third-party marketing databases?"
+    ],
+    atsFormattingAdvice: "Use the instant checker to test every tailored version of your resume before submitting on LinkedIn, Naukri, Indeed, or Workday. Because there is no scan limit, you can iterate until your structure and keyword match are clean.",
+    categories: [
+      {
+        categoryName: 'Zero-Friction Features',
+        description: 'Everything included free without signing up or logging in.',
+        keywords: ['No Sign-Up Required', 'Unlimited Free Scans', 'Instant PDF & DOCX Audit', 'Job Description Matcher', 'Bullet Point Rewriter', 'Single-Column Resume Builder', 'Free PDF Export']
+      },
+      {
+        categoryName: 'Browser-Only Privacy',
+        description: 'Why client-side execution protects job seekers.',
+        keywords: ['Local PDF.js Extraction', 'Local Mammoth DOCX Parsing', 'No Resume Storage on Servers', 'No Email Spam Lists', 'Open-Source Transparency']
+      },
+      {
+        categoryName: 'ATS Diagnostic Checks',
+        description: 'Core checks executed immediately on upload.',
+        keywords: ['Header & Contact Detection', 'Section Order Validation', 'Metric Density Score', 'Filler Word Detection', 'Keyword Gap Analysis']
+      },
+      {
+        categoryName: 'Export & Templates',
+        description: 'Build and download clean resumes with zero watermarks.',
+        keywords: ['Single-Column ATS Templates', 'No Watermark PDF', 'Clean Typography', 'Print-Ready Margins']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Tailoring Across Multiple Applications',
+        formula: 'Ran 5 consecutive job-description keyword checks in 10 minutes with no login wall, customizing project bullets for Backend, Full-Stack, and Cloud roles.',
+        explanation: 'Unlimited frictionless scans let candidates tailor per role instead of sending one generic PDF everywhere.'
+      },
+      {
+        title: 'Catching Broken PDF Text Before Submission',
+        formula: 'Detected an unreadable image-only PDF export via instant browser extraction and regenerated a clean selectable PDF before submitting to a Workday portal.',
+        explanation: 'Prevents silent auto-rejections caused by broken PDF exports.'
+      }
+    ],
+    commonMistakes: [
+      "Uploading personal resumes with home address and phone number to shady sites that sell candidate data.",
+      "Running out of '2 free scans' on paywalled tools before actually fixing your resume.",
+      "Forgetting to re-check your final exported PDF after making edits."
+    ]
+  },
+  jobscan_alternative: {
+    roleTitle: 'Free Jobscan Alternative',
+    metaDescription: 'Compare ATSCheck as a free Jobscan alternative with unlimited browser-based resume scans, keyword matching, and no account lock-in. Test your CV free.',
+    overview: 'Jobscan is widely known for ATS keyword matching, but its free tier limits scans and locks key optimization features behind a recurring monthly subscription. ATSCheck gives students, freshers, and job seekers a free, open-source alternative with unlimited browser-based resume audits, job-description keyword matching, and single-column PDF building.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are you hitting monthly scan limits while tailoring your resume for multiple job applications?",
+      "Do you need a free job-description keyword matcher plus a single-column resume builder in one place?",
+      "Do you want transparent heuristic checks without opaque 'pay to unlock' warnings?"
+    ],
+    atsFormattingAdvice: "Paste the full target job description into the matcher alongside your resume text. Focus on closing genuine missing hard-skill gaps you actually possess rather than chasing an arbitrary 100% match score.",
+    categories: [
+      {
+        categoryName: 'Why Seek a Jobscan Alternative',
+        description: 'Common pain points for students and active job seekers.',
+        keywords: ['Unlimited Free Scans', 'No Monthly Subscription', 'No Credit Card Trial', 'No Account Required', '100% Client-Side Privacy', 'Open-Source Codebase']
+      },
+      {
+        categoryName: 'Core Parity Features',
+        description: 'Essential ATS optimization tools available free on ATSCheck.',
+        keywords: ['Job Description Keyword Match', 'Hard & Soft Skill Gap Check', 'PDF & DOCX Text Audit', 'Section Heading Validation', 'Measurable Metric Check', 'Bullet Rewriter']
+      },
+      {
+        categoryName: 'Built-In Resume Studio',
+        description: 'Fix layout issues immediately without switching apps.',
+        keywords: ['Single-Column Builder', 'Student & SWE Templates', 'Instant PDF Export', 'Zero Watermarks']
+      },
+      {
+        categoryName: 'Target Job Portals',
+        description: 'Major ATS platforms where clean structure & keywords matter.',
+        keywords: ['Workday', 'Greenhouse', 'Lever', 'Taleo', 'iCIMS', 'Ashby', 'Naukri & LinkedIn Easy Apply']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Tailoring Without Scan Limits',
+        formula: 'Used unlimited browser-based keyword matching across 12 SDE job postings to align React, TypeScript, and AWS terminology, securing 3 technical screens in 2 weeks.',
+        explanation: 'Shows how unlimited iteration lets candidates adapt to each company’s exact stack.'
+      },
+      {
+        title: 'Fixing Structure + Keywords Together',
+        formula: 'Diagnosed missing section headers and weak bullet metrics in one audit, then exported a clean single-column PDF without paying for an external builder.',
+        explanation: 'Combines auditing and rebuilding in one free workflow.'
+      }
+    ],
+    commonMistakes: [
+      "Blindly stuffing every single word from a job description just to hit an artificial percentage score.",
+      "Ignoring PDF formatting and column order while focusing only on keyword count.",
+      "Paying for a monthly subscription when you only need a clean, targeted resume for active applications."
+    ]
+  },
+  zety_alternative: {
+    roleTitle: 'Free Zety Alternative',
+    metaDescription: 'Switch to a free Zety alternative with instant PDF resume export, single-column ATS templates, and zero surprise paywalls or subscriptions. Build free.',
+    overview: 'Many job seekers spend an hour building a resume on Zety only to hit a paywall when clicking Download PDF. ATSCheck provides a free, single-column resume builder and ATS checker where you can edit your resume, verify parsing readability, and export a clean PDF with zero paywalls or subscriptions.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does your current resume builder charge a fee or force a trial subscription just to download your PDF?",
+      "Is your template a single-column layout instead of a decorative two-column sidebar that breaks ATS parsing?",
+      "Can you check both formatting readability and job-description keyword match before downloading?"
+    ],
+    atsFormattingAdvice: "Avoid builders that lock your text inside proprietary multi-column layouts or require paid plans to export standard PDFs. Stick to clean, single-column typography with selectable text.",
+    categories: [
+      {
+        categoryName: 'Paywall-Free Workflow',
+        description: 'Build, audit, and export without surprise checkout screens.',
+        keywords: ['Free PDF Export', 'No Trial Trap', 'No Watermarks', 'No Account Lock-In', 'Instant Browser Editing', 'Unlimited Revisions']
+      },
+      {
+        categoryName: 'ATS-Safe Template Standards',
+        description: 'Why single-column beats decorative multi-column builders.',
+        keywords: ['Single-Column Flow', 'Selectable PDF Text', 'Standard Section Headers', 'No Graphic Skill Bars', 'Recruiter-Friendly Fonts', 'Clean Page Breaks']
+      },
+      {
+        categoryName: 'Built-In Quality Checks',
+        description: 'Verify your resume passes automated screening before sending.',
+        keywords: ['ATS Readability Audit', 'Keyword Gap Analyzer', 'Action Verb Check', 'Metric Density Score', 'X-Y-Z Bullet Guide']
+      },
+      {
+        categoryName: 'Ideal Candidates',
+        description: 'Who benefits most from a clean, free ATS builder.',
+        keywords: ['College Freshers', 'Software Engineers', 'Data Analysts', 'MBA & Finance Graduates', 'Career Switchers']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Replacing a Multi-Column Paid Template',
+        formula: 'Migrated a 2-column builder resume to a clean single-column ATS layout with quantified internship bullets, eliminating text-order scrambling on Workday portals.',
+        explanation: 'Single-column layouts parse reliably across every enterprise ATS while staying free to export.'
+      },
+      {
+        title: 'Rapid Role Customization',
+        formula: 'Duplicated and tailored 3 role-specific resume PDFs (Frontend, Full-Stack, SDE Intern) in under 15 minutes with zero export restrictions.',
+        explanation: 'Free unlimited PDF exports make role-by-role tailoring practical.'
+      }
+    ],
+    commonMistakes: [
+      "Taking screenshots of a paywalled resume preview — screenshots are images and fail 100% of ATS parsers.",
+      "Choosing flashy two-column templates with colour blocks that hurt readability on monochrome recruiter prints.",
+      "Exporting a resume without running a quick text-extraction check first."
+    ]
+  },
+  ece_fresher_resume: {
+    roleTitle: 'ECE Fresher Resume',
+    metaDescription: 'Optimize your ECE fresher resume with Embedded C, VLSI, Verilog, IoT, and IT switch ATS keywords. Includes campus project bullets. Check resume free.',
+    overview: 'Electronics & Communication Engineering (ECE) freshers apply to two very different tracks: Core Electronics (Embedded Systems, VLSI, IoT, Telecom) and IT/Software (TCS, Infosys, Accenture, product startups). Your resume fails ATS if it mixes vague lab names without specifying protocols, tools, or programming languages.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does your resume clearly align to either Core ECE (VLSI/Embedded) or Software/IT — or separate skills cleanly?",
+      "Are hardware communication protocols (UART, SPI, I2C, CAN) or EDA tools (Verilog, Cadence, MATLAB) explicitly named?",
+      "Do your final-year and mini-projects include measurable specs (latency, power, accuracy, memory footprint)?"
+    ],
+    atsFormattingAdvice: "If you are an ECE student applying for IT/Software roles, lead with Python/Java/C++, SQL, and software projects, while keeping hardware projects concise. If applying to core companies (Qualcomm, Texas Instruments, Bosch, Intel), lead with Embedded C, RTOS, Verilog, and PCB/microcontroller projects.",
+    categories: [
+      {
+        categoryName: 'Embedded Systems & IoT',
+        description: 'Core keywords for firmware, microcontroller, and automotive electronics roles.',
+        keywords: ['Embedded C / C++', 'ARM Cortex-M', 'STM32 / ESP32 / Arduino', 'RTOS (FreeRTOS)', 'UART / SPI / I2C / CAN', 'MQTT & IoT Protocols', 'Firmware Debugging', 'Oscilloscope & Logic Analyzer']
+      },
+      {
+        categoryName: 'VLSI & Digital Design',
+        description: 'Keywords for semiconductor, RTL, and verification fresher roles.',
+        keywords: ['Verilog / SystemVerilog', 'VHDL', 'RTL Design', 'FPGA Prototyping (Xilinx Vivado)', 'Cadence Virtuoso', 'Static Timing Analysis (STA)', 'Digital Electronics', 'CMOS Design', 'UVM Basics']
+      },
+      {
+        categoryName: 'Signal Processing & Telecom',
+        description: 'Keywords for communication, RF, and MATLAB simulation roles.',
+        keywords: ['MATLAB & Simulink', 'Digital Signal Processing (DSP)', '5G / LTE Fundamentals', 'RF & Antenna Design', 'PCB Design (KiCad / Altium)', 'LabVIEW']
+      },
+      {
+        categoryName: 'IT & Software Switch Stack',
+        description: 'Essential keywords when ECE freshers apply to SDE and MNC drives.',
+        keywords: ['Python', 'Java / C++', 'Data Structures & Algorithms', 'SQL & DBMS', 'Object-Oriented Programming', 'Linux / Git', 'REST APIs', 'Computer Networks']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Embedded IoT Capstone Bullet',
+        formula: 'Engineered an ESP32-based smart energy meter using Embedded C and MQTT over Wi-Fi, streaming real-time power telemetry at 1Hz with <2% measurement error vs. calibrated lab meter.',
+        explanation: 'Combines hardware platform (ESP32), protocol (MQTT), language (Embedded C), and accuracy metric.'
+      },
+      {
+        title: 'VLSI Verification Project Bullet',
+        formula: 'Designed and verified a 32-bit pipelined RISC-V ALU in Verilog using Xilinx Vivado, achieving 100% functional testbench coverage and meeting 100MHz timing constraints.',
+        explanation: 'Hits exact VLSI ATS terms (Verilog, Vivado, RISC-V, testbench coverage, MHz timing).'
+      }
+    ],
+    commonMistakes: [
+      "Writing 'Worked on Arduino project' without naming Embedded C, sensors, communication protocols, or results.",
+      "Sending a pure VLSI resume to a Java/Python software role without highlighting coding skills and DSA.",
+      "Listing lab equipment without linking them to a project outcome or debugging achievement."
+    ]
+  },
+  mechanical_engineer_fresher: {
+    roleTitle: 'Mechanical Engineer Fresher',
+    metaDescription: 'Add must-have mechanical engineer fresher ATS keywords like AutoCAD, SolidWorks, ANSYS, GD&T, and Lean manufacturing bullets. Audit your resume free.',
+    overview: 'Core mechanical engineering recruiters (Tata Motors, Mahindra, L&T, Bosch, Ashok Leyland, Siemens) screen fresher resumes for CAD/CAE software proficiency, GD&T standards, manufacturing processes, and SAE/BAJA/capstone fabrication experience. Generic project titles without software tools and tolerances get filtered out.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are exact CAD/CAE tool names listed (AutoCAD, SolidWorks, CATIA, Creo, ANSYS) rather than just 'CAD software'?",
+      "Do your fabrication, BAJA, or final-year project bullets mention measurable engineering results (weight reduction %, factor of safety, cycle time)?",
+      "Are manufacturing and quality keywords (GD&T, Six Sigma, Lean, CNC, FMEA) included where relevant?"
+    ],
+    atsFormattingAdvice: "Keep your resume to 1 page in a clean single-column layout. Do not embed CAD model screenshots or 3D renders inside your resume PDF — heavy images bloat file size and confuse ATS parsers. Link to a Google Drive or GrabCAD portfolio URL instead.",
+    categories: [
+      {
+        categoryName: 'CAD, CAM & CAE Tools',
+        description: 'Design and simulation software required by mechanical ATS filters.',
+        keywords: ['SolidWorks', 'AutoCAD (2D/3D)', 'CATIA V5', 'PTC Creo', 'ANSYS Workbench (FEA/CFD)', 'Fusion 360', 'MATLAB', 'Mastercam / CNC Programming']
+      },
+      {
+        categoryName: 'Design & Engineering Standards',
+        description: 'Core mechanical design and analysis keywords.',
+        keywords: ['GD&T (ASME Y14.5)', 'Finite Element Analysis (FEA)', 'Computational Fluid Dynamics (CFD)', 'Thermodynamics & Heat Transfer', 'Strength of Materials', 'Tolerance Stack-Up Analysis', 'Bill of Materials (BOM)']
+      },
+      {
+        categoryName: 'Manufacturing & Quality',
+        description: 'Production, plant engineering, and quality assurance terms.',
+        keywords: ['Lean Manufacturing', 'Six Sigma (Yellow/Green Belt)', 'Kaizen & 5S', 'FMEA (Failure Mode Analysis)', 'Root Cause Analysis (RCA)', 'CNC Machining', 'Sheet Metal & Welding', 'Quality Control (QC)']
+      },
+      {
+        categoryName: 'Core Campus Credentials',
+        description: 'High-signal competitions and industrial training keywords.',
+        keywords: ['SAE BAJA / Formula Bharat', 'Industrial Training / Plant Internship', 'ASME Student Member', 'Capstone Design Project', 'NPTEL Mechanical Courses']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'SAE BAJA / CAD Optimization Bullet',
+        formula: 'Redesigned the front suspension upright in SolidWorks and validated stress under 3G bump loads in ANSYS FEA, cutting component weight by 22% while maintaining a 2.1 factor of safety.',
+        explanation: 'Pairs named tools (SolidWorks, ANSYS FEA) with weight reduction and safety factor metrics.'
+      },
+      {
+        title: 'Manufacturing Plant Internship Bullet',
+        formula: 'Conducted time-motion and 5S bottleneck studies during a 6-week plant internship at an automotive supplier, reducing fixture changeover time by 18% on the CNC milling line.',
+        explanation: 'Demonstrates practical shop-floor impact using Lean/5S terminology and a quantified percentage gain.'
+      }
+    ],
+    commonMistakes: [
+      "Embedding large CAD assembly photos in the resume PDF instead of linking to an external portfolio.",
+      "Writing 'Knowledge of CAD' without naming SolidWorks, AutoCAD, CATIA, or ANSYS explicitly.",
+      "Omitting industrial training, plant visits, or workshop fabrication metrics from project bullets."
+    ]
+  },
+  bcom_fresher_resume: {
+    roleTitle: 'B.Com Fresher Resume',
+    metaDescription: 'Build a winning B.Com fresher resume with Tally Prime, GST filing, Advanced Excel, financial accounting, and Big 4 audit ATS keywords. Test free now.',
+    overview: 'B.Com freshers applying to Big 4 firms (Deloitte, EY, PwC, KPMG), banking operations, and corporate finance teams are screened for practical accounting software, tax compliance knowledge, and Excel data skills. Listing only "B.Com graduate, good communication" results in immediate rejection.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are practical accounting tools listed explicitly (Tally Prime, Zoho Books, QuickBooks, SAP FICO basics)?",
+      "Are Excel formulas and functions named (VLOOKUP, XLOOKUP, Pivot Tables, Macros) instead of just 'MS Office'?",
+      "Are relevant commerce certifications or coursework mentioned (NISM, CA/CMA Foundation, GST Practitioner, Financial Modeling)?"
+    ],
+    atsFormattingAdvice: "Use a crisp 1-page single-column format. Put Education (with B.Com specialization like Accounting & Finance or Honours) and Technical/Accounting Skills near the top, followed by Internships, Academic Projects, and Certifications.",
+    categories: [
+      {
+        categoryName: 'Accounting & Taxation',
+        description: 'Core commerce keywords for audit, tax, and accounts payable/receivable roles.',
+        keywords: ['Tally Prime', 'GST Return Filing (GSTR-1/3B)', 'TDS & Income Tax Basics', 'Accounts Payable & Receivable', 'Bank Reconciliation (BRS)', 'Journal Entries & Ledger', 'Balance Sheet & P&L', 'Statutory Audit Basics']
+      },
+      {
+        categoryName: 'Excel & Financial Tools',
+        description: 'Spreadsheet and ERP skills tested in commerce hiring.',
+        keywords: ['Advanced Microsoft Excel', 'Pivot Tables & VLOOKUP/XLOOKUP', 'Financial Modeling', 'SAP FICO (Basics)', 'Zoho Books / QuickBooks', 'Power BI (Basics)', 'MIS Reporting']
+      },
+      {
+        categoryName: 'Banking & Finance',
+        description: 'Keywords for banking operations, wealth, and analyst roles.',
+        keywords: ['KYC & AML Compliance', 'Financial Statement Analysis', 'Ratio Analysis', 'Working Capital Management', 'Mutual Funds & Equity Basics', 'NISM Certification']
+      },
+      {
+        categoryName: 'Audit & Soft Signals',
+        description: 'Professional signals valued by Big 4 and corporate finance teams.',
+        keywords: ['Internal Audit Support', 'Invoice Verification', 'Vendor Reconciliation', '99.8% Data Accuracy', 'Deadline-Driven Month-End Close']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'CA Firm / Accounting Internship Bullet',
+        formula: 'Assisted a 6-member audit team in reconciling 450+ monthly vendor invoices and preparing GSTR-1/3B filings in Tally Prime and Excel, achieving zero filing penalties across 12 SME clients.',
+        explanation: 'Turns a standard B.Com internship into concrete, quantified compliance and reconciliation proof.'
+      },
+      {
+        title: 'Financial Analysis College Project',
+        formula: 'Evaluated 5-year financial statements and liquidity ratios of 3 FMCG companies using Excel Pivot Tables and DCF basics, presenting an investment comparison report to a 40-student finance club.',
+        explanation: 'Shows applied financial statement analysis and Excel proficiency even with zero corporate experience.'
+      }
+    ],
+    commonMistakes: [
+      "Writing 'MS Office' instead of specifying 'Advanced Excel (VLOOKUP, XLOOKUP, Pivot Tables, Conditional Formatting)'.",
+      "Omitting Tally Prime, GST, or TDS knowledge when applying to accounting and tax analyst roles.",
+      "Adding personal details like father's name, marital status, or passport number — outdated Indian CV habits that waste space."
+    ]
+  },
+  bba_fresher_resume: {
+    roleTitle: 'BBA Fresher Resume',
+    metaDescription: 'Target BBA fresher ATS resume keywords for marketing, HR, sales, and operations roles. Includes internship metrics and clean format rules. Check free.',
+    overview: 'BBA freshers compete for Business Development, Digital Marketing, HR Executive, and Operations Analyst roles. ATS systems filter out generic "management graduate" resumes and rank candidates who show specialization keywords (CRM, SEO, recruitment sourcing, Excel KPIs) backed by internship or campus-fest numbers.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does your resume clearly reflect your BBA specialization (Marketing, Finance, HR, or Operations)?",
+      "Are business tools named explicitly (HubSpot, Salesforce, Google Analytics, Canva, Meta Ads, LinkedIn Recruiter, Excel)?",
+      "Do campus leadership or internship bullets include numbers (leads generated, event footfall, sponsorship raised, % growth)?"
+    ],
+    atsFormattingAdvice: "Keep it to 1 page, single-column, with zero decorative graphics. Recruiters hiring BBA freshers look for commercial clarity: quantified outcomes, clean formatting, and zero grammatical errors.",
+    categories: [
+      {
+        categoryName: 'Marketing & Growth',
+        description: 'Keywords for digital marketing, brand, and growth intern/fresher roles.',
+        keywords: ['Digital Marketing', 'SEO & Keyword Research', 'Meta Ads / Google Ads', 'Social Media Management', 'Google Analytics (GA4)', 'Content Strategy', 'Campaign ROI Analysis', 'Market Research']
+      },
+      {
+        categoryName: 'Sales & Business Development',
+        description: 'Keywords for B2B/B2C sales, account management, and BD roles.',
+        keywords: ['Lead Generation', 'Cold Outreach & Pitching', 'CRM (HubSpot / Salesforce)', 'B2B & B2C Sales', 'Pipeline Management', 'Client Onboarding', 'Conversion Rate Optimization', 'Negotiation']
+      },
+      {
+        categoryName: 'Human Resources (HR)',
+        description: 'Keywords for talent acquisition and HR generalist fresher roles.',
+        keywords: ['Talent Acquisition', 'Resume Screening', 'Candidate Sourcing (LinkedIn / Naukri)', 'Interview Scheduling', 'Employee Onboarding', 'HRIS Basics', 'Payroll Coordination', 'Employee Engagement']
+      },
+      {
+        categoryName: 'Operations & Analytics',
+        description: 'Keywords for operations executive and business analyst tracks.',
+        keywords: ['Operations Management', 'Vendor Coordination', 'Inventory Tracking', 'Excel (Pivot Tables, VLOOKUP)', 'KPI Dashboards', 'Process Improvement', 'Supply Chain Basics']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Campus Fest / Sponsorship Leadership',
+        formula: 'Led a 6-student sponsorship team for the annual BBA management fest, pitching 35 local brands and securing ₹1.8 Lakh in cash and in-kind sponsorships (30% above prior year).',
+        explanation: 'College fest work becomes strong B2B sales and negotiation proof when quantified.'
+      },
+      {
+        title: 'Digital Marketing Internship Bullet',
+        formula: 'Managed Instagram and LinkedIn campaigns for a D2C skincare startup, running A/B ad creatives in Meta Ads Manager that grew qualified website clicks by 42% in 6 weeks.',
+        explanation: 'Names the platform (Meta Ads Manager), method (A/B testing), and measurable marketing lift.'
+      }
+    ],
+    commonMistakes: [
+      "Using vague soft-skill bullets like 'Good leadership and communication skills' without any measurable proof.",
+      "Applying to Marketing, HR, and Finance with the exact same uncustomized resume.",
+      "Including a multi-paragraph 'Declaration' at the bottom — completely unnecessary in modern corporate resumes."
+    ]
+  },
+  uae_job_resume_ats: {
+    roleTitle: 'UAE Job Resume ATS',
+    metaDescription: 'Format your UAE job resume for Dubai and Abu Dhabi ATS systems. Includes visa status rules, Gulf-market keywords, and clean layout tips. Scan free.',
+    overview: 'Recruiters in Dubai and Abu Dhabi (Emirates, Emaar, Majid Al Futtaim, ADNOC, Etisalat/e&) receive thousands of international applications per role via Taleo, SAP SuccessFactors, and Workday. UAE ATS filters heavily weight current location/visa readiness, regional compliance awareness, and clean English formatting.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is your UAE visa status or availability clearly stated in the header (e.g., 'Currently in Dubai — Visit Visa / Golden Visa / Ready to Relocate Immediately')?",
+      "Is your phone number formatted with international country code (+971 or +91) and clean clickable email/LinkedIn?",
+      "Are your achievements quantified in AED or USD/percentage impact rather than unclear local abbreviations?"
+    ],
+    atsFormattingAdvice: "Keep your UAE CV clean, single-column, and 1–2 pages max. Unlike US/UK/Canada, a small professional headshot is optional in the UAE, but if you include an image inside a multi-column box, it can break Taleo/SuccessFactors parsers — so a text-only single-column ATS resume is safest for online portals.",
+    categories: [
+      {
+        categoryName: 'UAE Mobility & Visa Signals',
+        description: 'Key phrases UAE recruiters search when shortlisting immediate joiners.',
+        keywords: ['Based in Dubai, UAE', 'UAE Visit Visa (Immediate Joiner)', 'UAE Employment Visa', 'UAE Golden Visa Holder', 'Open to Relocation (Dubai / Abu Dhabi)', 'Valid UAE Driving License']
+      },
+      {
+        categoryName: 'Gulf Tech & Enterprise Stack',
+        description: 'High-demand technical and ERP keywords across UAE enterprises.',
+        keywords: ['SAP S/4HANA / Oracle ERP', 'AWS / Microsoft Azure', 'Python & SQL', 'Power BI / Tableau', 'React.js / Node.js', 'Cybersecurity & ISO 27001', 'Cloud Migration', 'ITIL v4']
+      },
+      {
+        categoryName: 'UAE Business & Operations',
+        description: 'Keywords for UAE finance, real estate, retail, and logistics roles.',
+        keywords: ['UAE VAT Compliance (FTA)', 'IFRS Accounting Standards', 'MENA Market Expansion', 'Key Account Management', 'Supply Chain & Logistics (Jebel Ali)', 'Stakeholder Management', 'P&L Ownership']
+      },
+      {
+        categoryName: 'ATS Portal Compatibility',
+        description: 'Enterprise hiring systems widely used in the UAE.',
+        keywords: ['SAP SuccessFactors', 'Oracle Taleo', 'Workday', 'Bayt / GulfTalent', 'LinkedIn Easy Apply']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'UAE Enterprise Tech Impact',
+        formula: 'Migrated 14 legacy reporting workflows to Power BI and Azure SQL for a retail operations team, cutting weekly regional sales consolidation time from 12 hours to 25 minutes.',
+        explanation: 'Pairs enterprise Microsoft/Azure stack (very common in UAE) with clear time-savings impact.'
+      },
+      {
+        title: 'Finance & VAT Compliance Bullet',
+        formula: 'Prepared monthly UAE VAT reconciliations and IFRS variance reports across 3 business units totaling AED 45M in annual revenue, achieving 100% on-time FTA submissions.',
+        explanation: 'Uses UAE-specific regulatory terms (FTA, UAE VAT, AED) that immediately signal Gulf readiness.'
+      }
+    ],
+    commonMistakes: [
+      "Leaving out your current location or visa/notice-period status — UAE recruiters prioritize candidates who can join within 2–4 weeks.",
+      "Using Rupees (₹/Lakhs/Crores) on a UAE resume — convert or express business impact in USD, AED, or percentages.",
+      "Sending a heavily designed 4-page CV with personal details like religion or passport number."
+    ]
+  },
+  dubai_tech_fresher: {
+    roleTitle: 'Dubai Tech Fresher',
+    metaDescription: 'Land interviews in Dubai with tech fresher ATS keywords for Careem, Noon, Talabat, and DIFC fintech roles. Clean single-column guide. Check CV free.',
+    overview: 'Dubai’s tech ecosystem (Careem, Noon, Talabat, Property Finder, Tabby, and DIFC fintech startups) hires software, data, and product talent from India and UAE universities. ATS filters look for production-ready cloud/full-stack skills, English clarity, and measurable engineering projects rather than generic college coursework.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are modern product-tech keywords present (TypeScript, React/Next.js, Python/Go, Docker, AWS, PostgreSQL, Redis)?",
+      "Do your projects include live URLs, GitHub links, and performance or user metrics?",
+      "Is your UAE availability / relocation readiness clearly noted in the contact header?"
+    ],
+    atsFormattingAdvice: "Use a crisp 1-page single-column English CV. Dubai tech startups use Greenhouse, Lever, and Ashby — the exact same ATS platforms as US/EU startups — so avoid tables, photos, and multi-column layouts.",
+    categories: [
+      {
+        categoryName: 'Dubai Product Tech Stack',
+        description: 'Languages and frameworks used by Careem, Noon, Talabat, and Tabby.',
+        keywords: ['TypeScript / JavaScript', 'React.js / Next.js', 'Node.js / NestJS', 'Python (FastAPI / Django)', 'Go (Golang)', 'Java / Kotlin', 'PostgreSQL / MongoDB', 'Redis & Kafka']
+      },
+      {
+        categoryName: 'Cloud, Mobile & Fintech',
+        description: 'High-demand domains in Dubai Internet City and DIFC.',
+        keywords: ['AWS (ECS, Lambda, S3)', 'Docker & Kubernetes', 'React Native / Flutter', 'Payment Gateway Integration (Stripe / Checkout.com)', 'REST & GraphQL APIs', 'CI/CD (GitHub Actions)']
+      },
+      {
+        categoryName: 'Data & AI Engineering',
+        description: 'Keywords for data analyst and ML fresher roles in Dubai.',
+        keywords: ['SQL & BigQuery', 'Apache Spark / Airflow', 'Power BI / Looker', 'Python (pandas, scikit-learn)', 'A/B Testing', 'LLM / RAG Integration']
+      },
+      {
+        categoryName: 'Hiring & Mobility Signals',
+        description: 'Location and readiness keywords for Dubai tech portals.',
+        keywords: ['Available for Dubai Relocation', 'UAE Visit Visa / Immediate Joiner', 'GitHub Portfolio', 'Remote-to-Dubai Onboarding']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'High-Scale E-Commerce / Delivery Project',
+        formula: 'Built a real-time order tracking microservice using Node.js, WebSockets, and Redis Geo, simulating 2,000 concurrent delivery updates with <80ms broadcast latency.',
+        explanation: 'Directly mirrors the real-time logistics domain of Careem, Talabat, and Noon.'
+      },
+      {
+        title: 'Fintech Payment Integration Bullet',
+        formula: 'Integrated Stripe webhook verification and idempotency keys in a Next.js checkout flow, eliminating duplicate charge edge cases across 1,500+ sandbox transactions.',
+        explanation: 'Shows production fintech awareness (idempotency, webhooks) valued by DIFC startups like Tabby.'
+      }
+    ],
+    commonMistakes: [
+      "Listing outdated academic tech only (Turbo C++, VB.NET) instead of modern cloud/web stacks.",
+      "No GitHub or live project links — Dubai startups filter heavily for builders who ship live code.",
+      "Ignoring English clarity or using decorative 2-column Canva templates that break Lever/Greenhouse."
+    ]
+  },
+  germany_english_tech_cv: {
+    roleTitle: 'Germany English Tech CV',
+    metaDescription: 'Prepare an English tech CV for Germany and Chancenkarte jobs. Covers German ATS rules, cloud & backend keywords, and EU Blue Card tips. Test CV free.',
+    overview: 'Germany’s tech hubs (Berlin, Munich, Hamburg, Frankfurt) actively hire English-speaking software, cloud, and data engineers from India via the EU Blue Card and Chancenkarte (Opportunity Card). German startups use Greenhouse, Personio, and Lever ATS systems where clean English keywords, EU-ready formatting, and GitHub proof matter most.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are your core tech keywords written in standard English matching German tech job postings (Java/Spring, Python, Kubernetes, AWS/GCP, TypeScript)?",
+      "Is your work authorization/relocation status clear (e.g., 'Eligible for EU Blue Card / Chancenkarte — Open to Relocation to Germany')?",
+      "If you know any German (A1/A2/B1), is your exact CEFR level listed honestly under Languages?"
+    ],
+    atsFormattingAdvice: "For international tech roles in Germany (English-language postings), a clean 1–2 page single-column CV without a photo works best for ATS parsing (Personio/Greenhouse). Include exact degree title (e.g., 'B.Tech in Computer Science — Anabin H+ recognized') if applying for Blue Card roles.",
+    categories: [
+      {
+        categoryName: 'German Tech Stack Demand',
+        description: 'Most-searched backend, frontend, and cloud skills in Berlin & Munich.',
+        keywords: ['Java & Spring Boot', 'Python (FastAPI / PyTorch)', 'TypeScript / React / Angular', 'Go (Golang)', 'Docker & Kubernetes', 'Terraform (IaC)', 'AWS / Google Cloud / Azure', 'PostgreSQL & Kafka']
+      },
+      {
+        categoryName: 'Engineering Practices (DACH)',
+        description: 'Quality and compliance signals prized by German engineering teams.',
+        keywords: ['Clean Code & TDD', 'Unit & Integration Testing', 'CI/CD (GitLab CI / GitHub Actions)', 'GDPR Data Privacy Compliance', 'Microservices Architecture', 'Agile / Scrum', 'ISO 27001 Awareness']
+      },
+      {
+        categoryName: 'Visa & Degree Signals',
+        description: 'Keywords that reassure German HR on Blue Card / Chancenkarte eligibility.',
+        keywords: ['EU Blue Card Eligible', 'Chancenkarte (Opportunity Card)', 'Anabin H+ University', 'English (C1/Fluent)', 'German (A1/A2 Learning)', 'Relocation Ready (Berlin / Munich)']
+      },
+      {
+        categoryName: 'German ATS Platforms',
+        description: 'Common applicant tracking systems used by German employers.',
+        keywords: ['Personio', 'Greenhouse', 'Lever', 'Workday', 'SAP SuccessFactors']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Backend & GDPR Compliance Bullet',
+        formula: 'Built a GDPR-compliant user data export and anonymization pipeline in Java Spring Boot and PostgreSQL, processing 50K+ user records with automated audit logging.',
+        explanation: 'GDPR awareness is a major differentiator for EU/German engineering teams.'
+      },
+      {
+        title: 'Cloud & Reliability Engineering Bullet',
+        formula: 'Containerized 4 Python microservices with Docker and GitLab CI, cutting deployment rollback time from 35 minutes to under 3 minutes across staging environments.',
+        explanation: 'Highlights GitLab CI (very popular in Germany) and concrete DevOps reliability metrics.'
+      }
+    ],
+    commonMistakes: [
+      "Claiming 'German fluent' when you only know basic phrases — always state honest CEFR levels (A1, A2, B1).",
+      "Omitting relocation or Blue Card eligibility, causing smaller German firms to assume sponsorship is impossible.",
+      "Using complex multi-column tables that break Personio or Workday parsing."
+    ]
+  },
+  jpmorgan_software_engineer_resume: {
+    roleTitle: 'JPMorgan Software Engineer',
+    metaDescription: 'Target JPMorgan Chase software engineer ATS keywords: Java, Spring Boot, microservices, Kafka, AWS, and fintech scale metrics. Check your resume free.',
+    overview: 'JPMorgan Chase hires thousands of software engineers in India (Bengaluru, Mumbai, Hyderabad) through Code for Good, campus drives, and lateral portals. Their Taleo/Workday ATS systems screen heavily for enterprise Java/Python backend skills, cloud-native microservices, event streaming (Kafka), and high-reliability financial system mindset.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Are enterprise backend keywords present (Java, Spring Boot, Microservices, REST APIs, SQL, Kafka, AWS)?",
+      "Do your project or internship bullets mention reliability, security, testing (JUnit/Mockito), or transaction scale?",
+      "If you participated in Code for Good or any social-impact hackathon, is it highlighted with team scope and shipped MVP?"
+    ],
+    atsFormattingAdvice: "Keep your resume 1 page (for freshers/SEP applicants) in a strict single-column format. JPMorgan uses enterprise ATS portals that parse plain headings ('Education', 'Experience', 'Technical Skills', 'Projects') most reliably.",
+    categories: [
+      {
+        categoryName: 'Core Enterprise Backend',
+        description: 'Primary languages and frameworks across JPMorgan Chase engineering teams.',
+        keywords: ['Java (8/17/21)', 'Spring Boot', 'Python', 'Microservices Architecture', 'RESTful APIs', 'SQL (Oracle / PostgreSQL)', 'Object-Oriented Design', 'Data Structures & Algorithms']
+      },
+      {
+        categoryName: 'Cloud, Streaming & DevOps',
+        description: 'Modern distributed systems stack used in JPMC Chase & CIB tech.',
+        keywords: ['Apache Kafka', 'AWS (EC2, S3, EKS, Lambda)', 'Kubernetes & Docker', 'CI/CD (Jenkins / Jules)', 'Terraform', 'Redis Caching', 'Distributed Systems']
+      },
+      {
+        categoryName: 'Testing, Security & Quality',
+        description: 'Banking-grade engineering keywords that set candidates apart.',
+        keywords: ['JUnit & Mockito', 'Test-Driven Development (TDD)', 'OAuth 2.0 / JWT Security', 'API Rate Limiting', 'ACID Transactions', '99.9%+ Uptime SLA', 'SonarQube / Code Quality']
+      },
+      {
+        categoryName: 'Frontend & Campus Signals',
+        description: 'UI stack and JPMC early-career hiring touchpoints.',
+        keywords: ['React.js / TypeScript', 'JPMorgan Code for Good', 'Agile / Scrum', 'Git & Bitbucket', 'System Design Basics']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Fintech / Transaction Integrity Bullet',
+        formula: 'Built a payment ledger microservice using Java Spring Boot, Kafka, and PostgreSQL with idempotent API handling and JUnit test coverage of 92%, processing 10K simulated transactions/min.',
+        explanation: 'Hits JPMorgan’s exact core stack (Java, Spring Boot, Kafka, PostgreSQL, JUnit) plus transaction reliability.'
+      },
+      {
+        title: 'Hackathon / Code for Good Style Bullet',
+        formula: 'Collaborated in a 6-member agile team during a 24-hour social-good hackathon to ship a React + Node.js NGO donor portal with role-based JWT auth, finishing in the top 5 of 80 teams.',
+        explanation: 'Mirrors the exact team-collaboration and rapid-MVP skills evaluated in Code for Good.'
+      }
+    ],
+    commonMistakes: [
+      "Listing only frontend or toy CRUD apps without mentioning database transactions, testing, or security.",
+      "Omitting Java or Spring Boot if you know them — JPMorgan’s largest India engineering footprint runs on Java.",
+      "Using a 2-column or graphic-heavy PDF that scrambles on enterprise application portals."
+    ]
   }
 };

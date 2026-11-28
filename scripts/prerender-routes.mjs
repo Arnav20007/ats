@@ -53,7 +53,9 @@ const pageSchema = (page) => {
         url: `${siteUrl}/about`,
         sameAs: [
           'https://github.com/Arnav20007',
-          'https://github.com/Arnav20007/ats'
+          'https://github.com/Arnav20007/ats',
+          'https://www.producthunt.com/products/free-ats-resume-checker-and-job-match',
+          'https://peerlist.io/arnavsin1221/project/free-ats-resume-checker--job-match'
         ]
       },
       breadcrumb: {
