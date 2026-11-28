@@ -305,6 +305,42 @@
     "path": "/keywords/internship-resume-ats",
     "heading": "College Student Internship ATS Resume Keywords"
   },
+  "keywords_microsoft_sde_fresher": {
+    "title": "Microsoft SDE Fresher Resume Keywords & ATS Guide | ATSCheck",
+    "description": "Target Microsoft SDE fresher ATS resume keywords, C# .NET, Azure, DSA, and system design bullets for campus and off-campus hiring. Free in-browser resume check.",
+    "path": "/keywords/microsoft-sde-fresher",
+    "heading": "Microsoft SDE Fresher ATS Resume Keywords"
+  },
+  "keywords_react_developer_fresher": {
+    "title": "React Developer Fresher Resume Keywords & ATS Checklist | ATSCheck",
+    "description": "Essential React.js fresher ATS resume keywords, hooks, Redux, REST APIs, and frontend engineering bullets with quantifiable examples. Free ATS resume scan.",
+    "path": "/keywords/react-developer-fresher",
+    "heading": "React Developer Fresher ATS Resume Keywords"
+  },
+  "keywords_machine_learning_engineer": {
+    "title": "Machine Learning Engineer Resume Keywords & ATS Guide | ATSCheck",
+    "description": "Top ML engineer ATS resume keywords, PyTorch, TensorFlow, scikit-learn, model deployment, and MLOps bullets for freshers and experienced candidates. Free check.",
+    "path": "/keywords/machine-learning-engineer",
+    "heading": "Machine Learning Engineer ATS Resume Keywords"
+  },
+  "keywords_data_engineer_fresher": {
+    "title": "Data Engineer Fresher Resume Keywords & ATS Guide | ATSCheck",
+    "description": "Target data engineer fresher ATS keywords, Apache Spark, Kafka, Airflow, SQL pipelines, and ETL engineering bullets for campus and tech hiring. Free ATS scan.",
+    "path": "/keywords/data-engineer-fresher",
+    "heading": "Data Engineer Fresher ATS Resume Keywords"
+  },
+  "keywords_goldman_sachs_analyst": {
+    "title": "Goldman Sachs Analyst Resume Keywords & ATS Format | ATSCheck",
+    "description": "Review Goldman Sachs analyst ATS resume keywords, financial modeling, Python quant skills, and investment banking bullets for campus recruitment. Free resume test.",
+    "path": "/keywords/goldman-sachs-analyst",
+    "heading": "Goldman Sachs Analyst ATS Resume Keywords"
+  },
+  "keywords_mba_fresher_resume": {
+    "title": "MBA Fresher Resume Keywords & ATS Checklist | ATSCheck",
+    "description": "Essential MBA fresher ATS resume keywords for consulting, finance, and operations roles. Strategy, analytics, leadership bullets and formatting guide. Free ATS check.",
+    "path": "/keywords/mba-fresher-resume",
+    "heading": "MBA Fresher ATS Resume Keywords"
+  },
   "notFound": {
     "title": "Page Not Found | ATSCheck",
     "description": "The page you requested could not be found.",

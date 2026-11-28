@@ -2273,5 +2273,335 @@ categories: [
     "Listing vague high-school achievements instead of collegiate software projects and technical coursework.",
     "Omitting hyperlinks to project source code on GitHub, leaving recruiters unable to verify technical claims."
   ]
-}
+},
+
+  'microsoft-sde-fresher': {
+    slug: 'microsoft-sde-fresher',
+    roleTitle: 'Microsoft SDE Fresher & New Graduate',
+    shortTitle: 'Microsoft SDE',
+    seoTitle: 'Microsoft SDE Fresher ATS Resume Keywords – Checklist & Guide',
+    metaDescription: 'Essential ATS resume keywords, C# .NET, Azure, DSA, and system design bullets for Microsoft SDE fresher campus and off-campus hiring. 100% free checklist.',
+    overview: 'Microsoft SDE hiring focuses on strong DSA fundamentals, object-oriented design, and cloud-native development. Resumes need measurable project impact and clear evidence of system thinking over mere coursework lists.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume show strong DSA fundamentals with LeetCode or competitive programming evidence?",
+      "Are C#, .NET, TypeScript, or Python projects tied to measurable outcomes or GitHub repositories?",
+      "Is Azure, cloud services, or distributed systems exposure explicitly mentioned?"
+    ],
+    atsFormattingAdvice: "Microsoft ATS systems parse single-column resumes most reliably. Avoid multi-column skill bars and graphical ratings. Use bold section headers like 'Technical Skills', 'Projects', and 'Education' in a clean sans-serif font.",
+    categories: [
+      {
+        categoryName: 'Core Languages & Runtimes',
+        description: 'Primary languages evaluated in Microsoft SDE interviews and OA rounds.',
+        keywords: ['C#', '.NET Core', 'TypeScript', 'Python', 'Java', 'C++', 'JavaScript', 'SQL']
+      },
+      {
+        categoryName: 'Azure & Cloud Infrastructure',
+        description: 'Microsoft cloud platform services that signal cloud-native readiness.',
+        keywords: ['Microsoft Azure', 'Azure Functions', 'Azure Blob Storage', 'Azure DevOps', 'Azure Kubernetes Service (AKS)', 'CosmosDB', 'Active Directory']
+      },
+      {
+        categoryName: 'System Design & Architecture',
+        description: 'Concepts tested in Microsoft SDE design rounds.',
+        keywords: ['Distributed Systems', 'Microservices Architecture', 'REST APIs', 'Event-Driven Architecture', 'Load Balancing', 'Caching (Redis)', 'Message Queues']
+      },
+      {
+        categoryName: 'DSA & Problem Solving',
+        description: 'Algorithmic competence signals valued in Microsoft OA and coding interviews.',
+        keywords: ['Data Structures & Algorithms', 'Dynamic Programming', 'Graph Algorithms', 'Tree Traversal', 'Binary Search', 'Competitive Programming', 'LeetCode']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Azure Cloud Migration Project',
+        formula: 'Migrated a monolithic college project to Azure microservices using .NET 8 and Azure Service Bus, reducing simulated latency by 40% under load testing with 500 concurrent users.',
+        explanation: 'Demonstrates cloud-native thinking, Microsoft tech stack fluency, and quantified performance improvement.'
+      },
+      {
+        title: 'Competitive Programming Achievement',
+        formula: 'Ranked in the top 3% globally on LeetCode (500+ problems solved) with consistent participation in Microsoft-sponsored coding contests.',
+        explanation: 'Provides objective algorithmic competence signal valued in Microsoft SDE screening.'
+      }
+    ],
+    commonMistakes: [
+      "Using Java-only projects when Microsoft heavily evaluates C# and .NET ecosystem fluency.",
+      "Omitting Azure or cloud experience, which is a differentiator even for fresher SDE roles.",
+      "Listing DSA without quantifiable proof (e.g., LeetCode rating, contest rank, or problem count)."
+    ]
+  },
+
+  'react-developer-fresher': {
+    slug: 'react-developer-fresher',
+    roleTitle: 'React.js Developer Fresher & Frontend Engineer',
+    shortTitle: 'React Developer',
+    seoTitle: 'React Developer Fresher ATS Resume Keywords – Checklist & Guide',
+    metaDescription: 'Top React.js fresher ATS resume keywords, hooks, Redux, REST APIs, and frontend engineering bullets with quantifiable achievement examples. Free checklist.',
+    overview: 'React developer ATS filters look for component architecture fluency, state management patterns, performance optimization evidence, and API integration skills. Generic "HTML/CSS/JS" resumes fail modern frontend ATS filters.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume list React-specific concepts (hooks, context, component lifecycle) beyond just 'React'?",
+      "Are portfolio projects linked with live URLs or GitHub repositories?",
+      "Is performance optimization (lazy loading, code splitting, Lighthouse score) mentioned with metrics?"
+    ],
+    atsFormattingAdvice: "Frontend developer resumes are often over-designed with multi-column layouts and CSS-mimicking visual formats. These break ATS text extraction. Use a clean single-column layout and list frameworks as plain comma-separated text under a 'Technical Skills' section.",
+    categories: [
+      {
+        categoryName: 'Core React Ecosystem',
+        description: 'React-specific concepts that signal genuine framework proficiency.',
+        keywords: ['React.js', 'React Hooks (useState, useEffect, useCallback)', 'React Router', 'Context API', 'Redux Toolkit', 'Next.js', 'Server-Side Rendering (SSR)', 'React Query']
+      },
+      {
+        categoryName: 'Frontend Languages & Styling',
+        description: 'Base web technologies and styling systems expected in modern frontend roles.',
+        keywords: ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'SASS/SCSS', 'Responsive Design', 'CSS Grid & Flexbox']
+      },
+      {
+        categoryName: 'API Integration & State',
+        description: 'Backend communication and data management patterns.',
+        keywords: ['REST API Integration', 'Axios', 'Fetch API', 'GraphQL', 'WebSockets', 'JWT Authentication', 'OAuth 2.0']
+      },
+      {
+        categoryName: 'Build Tools & Performance',
+        description: 'Toolchain and optimization skills that differentiate senior-ready freshers.',
+        keywords: ['Vite', 'Webpack', 'Jest & React Testing Library', 'Lazy Loading', 'Code Splitting', 'Lighthouse Performance Score', 'Web Vitals (LCP, FID, CLS)', 'Git & GitHub']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'React Portfolio Project Performance',
+        formula: 'Built a job-search aggregator in React 18 and Next.js with server-side rendering, achieving a Lighthouse performance score of 96 and reducing first contentful paint from 3.2s to 0.9s.',
+        explanation: 'Provides concrete, measurable frontend performance metrics that ATS systems and hiring managers both value.'
+      },
+      {
+        title: 'State Management Implementation',
+        formula: 'Refactored a React e-commerce cart from prop drilling to Redux Toolkit, reducing unnecessary re-renders by 60% and cutting component file size by 35% across 12 components.',
+        explanation: 'Demonstrates architectural decision-making and measurable impact on codebase quality.'
+      }
+    ],
+    commonMistakes: [
+      "Listing 'React' without specifying version, hooks usage, or component patterns — ATS systems treat this as a generic term.",
+      "Omitting TypeScript, which is now standard in most React job descriptions and filtered by ATS.",
+      "No live project URLs or GitHub links, making it impossible for recruiters to verify frontend claims."
+    ]
+  },
+
+  'machine-learning-engineer': {
+    slug: 'machine-learning-engineer',
+    roleTitle: 'Machine Learning Engineer & AI Researcher',
+    shortTitle: 'ML Engineer',
+    seoTitle: 'ML Engineer ATS Resume Keywords – Checklist & Guide | ATSCheck',
+    metaDescription: 'Top machine learning engineer ATS resume keywords, PyTorch, TensorFlow, MLOps, and model deployment bullets for freshers and experienced candidates. Free checklist.',
+    overview: 'ML engineer ATS filters screen for specific framework fluency (PyTorch vs TensorFlow), model deployment experience, dataset scale, and measurable model performance metrics. Vague "AI/ML experience" phrases score near zero.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume quantify model performance with industry metrics (accuracy %, F1-score, AUC-ROC, BLEU score)?",
+      "Is production deployment experience (REST API serving, Docker, cloud ML services) mentioned?",
+      "Are specific datasets, parameter counts, or training compute scales referenced?"
+    ],
+    atsFormattingAdvice: "ML resumes often embed LaTeX-formatted mathematical notation or PDF-exported Jupyter notebooks. These are completely unreadable by ATS parsers. Use plain text for all technical skills and spell out acronyms (e.g., 'Convolutional Neural Network (CNN)') at least once.",
+    categories: [
+      {
+        categoryName: 'ML Frameworks & Libraries',
+        description: 'Core deep learning and ML frameworks that ATS systems explicitly filter for.',
+        keywords: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Keras', 'Hugging Face Transformers', 'JAX', 'XGBoost', 'LightGBM']
+      },
+      {
+        categoryName: 'Model Types & Architectures',
+        description: 'Specific model families and architectures that signal specialization depth.',
+        keywords: ['Large Language Models (LLMs)', 'Transformer Architecture', 'Convolutional Neural Networks (CNN)', 'Recurrent Neural Networks (RNN)', 'Reinforcement Learning (RL)', 'Generative Adversarial Networks (GANs)', 'Diffusion Models', 'RAG (Retrieval-Augmented Generation)']
+      },
+      {
+        categoryName: 'MLOps & Model Deployment',
+        description: 'Production deployment and model lifecycle management skills.',
+        keywords: ['MLflow', 'Weights & Biases (W&B)', 'Docker', 'Kubernetes', 'FastAPI Model Serving', 'AWS SageMaker', 'Google Vertex AI', 'Model Quantization', 'ONNX']
+      },
+      {
+        categoryName: 'Data Engineering & Python Stack',
+        description: 'Data pipeline and scientific computing skills foundational to ML roles.',
+        keywords: ['Python', 'NumPy', 'Pandas', 'Apache Spark', 'SQL', 'Data Preprocessing', 'Feature Engineering', 'A/B Testing', 'Statistical Modeling']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Fine-tuned LLM for Domain Task',
+        formula: 'Fine-tuned a Llama 3.1 8B model on a 50K domain-specific QA dataset using LoRA adapters, achieving 91.2% answer accuracy versus 74.3% zero-shot baseline on held-out evaluation set.',
+        explanation: 'Provides specific model, technique, dataset scale, and quantified accuracy improvement — exactly what ML ATS filters and hiring managers look for.'
+      },
+      {
+        title: 'Production Model Deployment',
+        formula: 'Deployed a scikit-learn fraud detection classifier as a FastAPI microservice on AWS SageMaker, reducing inference latency from 420ms to 38ms through ONNX quantization and batch processing.',
+        explanation: 'Demonstrates full MLOps cycle from training to production with concrete latency metrics.'
+      }
+    ],
+    commonMistakes: [
+      "Listing 'Machine Learning' as a skill without specifying frameworks, model types, or measurable outcomes.",
+      "No mention of MLOps, deployment, or production experience — research-only profiles are deprioritized for engineer roles.",
+      "Omitting dataset scale or model performance benchmarks, leaving hiring managers unable to gauge project scope."
+    ]
+  },
+
+  'data-engineer-fresher': {
+    slug: 'data-engineer-fresher',
+    roleTitle: 'Data Engineer Fresher & ETL Developer',
+    shortTitle: 'Data Engineer',
+    seoTitle: 'Data Engineer Fresher ATS Resume Keywords – Checklist & Guide',
+    metaDescription: 'Target data engineer fresher ATS keywords, Apache Spark, Kafka, Airflow, SQL pipelines, and ETL engineering bullets for campus and tech hiring. Free ATS scan.',
+    overview: 'Data engineer ATS systems filter specifically for pipeline orchestration tools, distributed processing frameworks, and cloud data warehouse experience. Generic SQL skills alone will not clear modern data engineering ATS filters.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume mention specific pipeline orchestration tools (Airflow, Prefect, dbt)?",
+      "Is data volume or throughput scale quantified (e.g., GB/day, millions of records)?",
+      "Are cloud data warehouse platforms (BigQuery, Snowflake, Redshift) explicitly listed?"
+    ],
+    atsFormattingAdvice: "Data engineering resumes frequently include complex ERD diagrams or pipeline architecture images embedded as screenshots. These are entirely invisible to ATS text parsers. Describe pipeline architectures in plain text bullet points with measurable throughput numbers.",
+    categories: [
+      {
+        categoryName: 'Pipeline & Orchestration',
+        description: 'ETL/ELT workflow management tools that ATS filters for data engineer roles.',
+        keywords: ['Apache Airflow', 'Apache Kafka', 'Apache Spark', 'dbt (Data Build Tool)', 'Prefect', 'Luigi', 'Apache Flink', 'Databricks']
+      },
+      {
+        categoryName: 'Cloud Data Warehouses & Storage',
+        description: 'Cloud-native storage and analytics platforms for scalable data engineering.',
+        keywords: ['Google BigQuery', 'Snowflake', 'Amazon Redshift', 'Azure Synapse Analytics', 'AWS S3', 'Delta Lake', 'Apache Iceberg', 'Parquet Format']
+      },
+      {
+        categoryName: 'Languages & Query Engines',
+        description: 'Programming and query languages expected in data engineering pipelines.',
+        keywords: ['Python', 'SQL (Advanced)', 'PySpark', 'Scala', 'Bash Scripting', 'dbt SQL', 'HiveQL', 'Presto/Trino']
+      },
+      {
+        categoryName: 'Data Quality & Monitoring',
+        description: 'Data observability and quality assurance practices for production pipelines.',
+        keywords: ['Great Expectations', 'Data Quality Validation', 'Pipeline Monitoring', 'SLA Management', 'Data Lineage', 'Apache Atlas', 'Prometheus & Grafana']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Batch ETL Pipeline Performance',
+        formula: 'Built an Apache Spark ETL pipeline on Databricks processing 15 GB of daily log data, reducing nightly batch runtime from 4.2 hours to 38 minutes through partition pruning and broadcast joins.',
+        explanation: 'Quantifies data volume, runtime improvement, and specific Spark optimization techniques valued in data engineering hiring.'
+      },
+      {
+        title: 'Real-Time Kafka Streaming Pipeline',
+        formula: 'Designed a Kafka-to-BigQuery streaming pipeline ingesting 2M+ events per hour with less than 500ms end-to-end latency, enabling real-time dashboard refresh for a college capstone analytics project.',
+        explanation: 'Demonstrates real-time systems thinking with concrete throughput and latency metrics.'
+      }
+    ],
+    commonMistakes: [
+      "Listing only SQL and Excel without mentioning distributed processing frameworks like Spark or Kafka.",
+      "No data volume or pipeline throughput metrics — 'processed large datasets' is meaningless without scale.",
+      "Omitting cloud data warehouse experience (BigQuery, Snowflake) which is now baseline for most data engineer job descriptions."
+    ]
+  },
+
+  'goldman-sachs-analyst': {
+    slug: 'goldman-sachs-analyst',
+    roleTitle: 'Goldman Sachs Analyst & Investment Banking Associate',
+    shortTitle: 'Goldman Sachs Analyst',
+    seoTitle: 'Goldman Sachs Analyst ATS Resume Keywords – Checklist & Guide',
+    metaDescription: 'Review Goldman Sachs analyst ATS resume keywords, financial modeling, Python quant skills, and investment banking bullets for campus recruitment. Free resume test.',
+    overview: 'Goldman Sachs ATS systems for analyst roles screen for quantitative finance skills, financial modeling proficiency, programming languages (Python/SQL), and demonstrated analytical impact. Generic "finance background" phrases score poorly.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does the resume quantify financial analysis outcomes (deal size, portfolio value, % return)?",
+      "Are Python, SQL, or VBA listed alongside specific financial analysis use cases?",
+      "Is relevant certification (CFA Level 1, Bloomberg Terminal, financial modeling) explicitly mentioned?"
+    ],
+    atsFormattingAdvice: "Finance resumes often use decorative borders, shading, and table-based layouts that look professional in PDF but fail ATS text extraction completely. Goldman Sachs recruiters use ATS systems that require clean single-column plain text parsing with standard section headers.",
+    categories: [
+      {
+        categoryName: 'Financial Modeling & Valuation',
+        description: 'Core quantitative finance skills evaluated in Goldman Sachs analyst screening.',
+        keywords: ['DCF Valuation', 'LBO Modeling', 'Comparable Company Analysis (CCA)', 'Precedent Transaction Analysis', 'Three-Statement Financial Modeling', 'Sensitivity Analysis', 'Scenario Planning', 'Bloomberg Terminal']
+      },
+      {
+        categoryName: 'Quantitative & Programming Skills',
+        description: 'Technical skills that differentiate quantitative analysts in Goldman Sachs hiring.',
+        keywords: ['Python (NumPy, Pandas)', 'SQL', 'VBA (Excel Macros)', 'R Statistical Computing', 'Monte Carlo Simulation', 'Risk Modeling', 'Quantitative Analysis', 'Stochastic Calculus Basics']
+      },
+      {
+        categoryName: 'Markets & Products Knowledge',
+        description: 'Financial products and market knowledge expected at Goldman Sachs analyst level.',
+        keywords: ['Equity Research', 'Fixed Income', 'Derivatives', 'M&A Advisory', 'Capital Markets', 'IPO Process', 'Private Equity', 'Asset Management', 'Risk Management']
+      },
+      {
+        categoryName: 'Reporting & Communication Tools',
+        description: 'Presentation and data communication platforms used in investment banking.',
+        keywords: ['Microsoft Excel (Advanced)', 'PowerPoint Pitch Decks', 'FactSet', 'Capital IQ', 'PitchBook', 'Refinitiv Eikon', 'Financial Reporting', 'Executive Presentations']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Investment Research Project',
+        formula: 'Built a DCF and comparable company valuation model for a 3-stock equity research report on Indian EV sector, projecting 18-month price targets within 12% variance of actual Bloomberg consensus.',
+        explanation: 'Provides a specific valuation methodology, sector context, and objective accuracy benchmark.'
+      },
+      {
+        title: 'Python Financial Analysis',
+        formula: 'Automated a weekly portfolio performance attribution report using Python (Pandas, Matplotlib), reducing manual Excel preparation time from 6 hours to 25 minutes for a college investment club managing ₹5L AUM.',
+        explanation: 'Quantifies time savings and demonstrates Python applied to real financial analysis — a key Goldman Sachs differentiator.'
+      }
+    ],
+    commonMistakes: [
+      "Listing 'financial analysis' without specifying the valuation methodology or modeling tool used.",
+      "No programming or quantitative skills listed — Goldman Sachs analyst roles now require Python or SQL proficiency.",
+      "Omitting deal size, portfolio AUM, or financial metrics that give scope context to analytical achievements."
+    ]
+  },
+
+  'mba-fresher-resume': {
+    slug: 'mba-fresher-resume',
+    roleTitle: 'MBA Fresher & Business Management Graduate',
+    shortTitle: 'MBA Fresher',
+    seoTitle: 'MBA Fresher ATS Resume Keywords – Checklist & Guide | ATSCheck',
+    metaDescription: 'Essential MBA fresher ATS resume keywords for consulting, finance, and operations roles. Strategy, analytics, leadership bullets and formatting guide. Free ATS check.',
+    overview: 'MBA fresher ATS filters for consulting, finance, and operations roles screen for leadership impact, quantified business outcomes, strategic project scope, and cross-functional team evidence. Generic soft-skill resumes are auto-filtered.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Does every bullet point quantify business impact (revenue, cost savings, % improvement, team size)?",
+      "Are case competition results or consulting project outcomes explicitly mentioned with measurable outcomes?",
+      "Is specialization (Finance, Marketing, Strategy, Operations) consistently reflected in keywords?"
+    ],
+    atsFormattingAdvice: "MBA resumes often feature decorative horizontal lines, logo-heavy headers, and graphical competency charts. These break ATS parsing. Use a clean, single-column reverse-chronological format with bold section headers and plain text bullet points starting with strong action verbs.",
+    categories: [
+      {
+        categoryName: 'Strategy & Consulting',
+        description: 'Management consulting and strategic planning keywords for MBA roles.',
+        keywords: ['Strategic Planning', 'Business Case Development', 'Go-to-Market Strategy', 'Market Entry Analysis', 'Competitive Intelligence', 'McKinsey Problem-Solving Framework', 'Business Process Optimization', 'Executive Stakeholder Management']
+      },
+      {
+        categoryName: 'Finance & Analytics',
+        description: 'Quantitative finance and data analytics skills for MBA finance specialization.',
+        keywords: ['Financial Modeling', 'P&L Management', 'Budget Planning & Forecasting', 'ROI Analysis', 'SQL Data Analysis', 'Tableau / Power BI', 'Excel Financial Modeling', 'Variance Analysis']
+      },
+      {
+        categoryName: 'Operations & Supply Chain',
+        description: 'Operations management keywords for MBA operations and supply chain roles.',
+        keywords: ['Supply Chain Optimization', 'Process Improvement (Lean / Six Sigma)', 'Inventory Management', 'Vendor Negotiation', 'Project Management (PMP / Agile)', 'Cross-Functional Team Leadership', 'KPI Dashboard Design', 'ERP Systems (SAP / Oracle)']
+      },
+      {
+        categoryName: 'Marketing & Growth',
+        description: 'Marketing strategy and growth keywords for MBA marketing specialization.',
+        keywords: ['Brand Strategy', 'Digital Marketing', 'Customer Segmentation', 'Consumer Insights', 'Go-to-Market Campaigns', 'CRM (Salesforce)', 'B2B Sales Strategy', 'Market Research & Sizing']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Strategy Consulting Project Impact',
+        formula: 'Led a 4-member MBA consulting team for a live market-entry project for an FMCG client, delivering a 3-scenario GTM strategy that the client adopted for a ₹2 Cr product launch in Tier-2 cities.',
+        explanation: 'Shows leadership scope (team size), real client context, strategic deliverable, and financial scale of impact.'
+      },
+      {
+        title: 'Operations Efficiency Achievement',
+        formula: 'Redesigned procurement workflow for a college canteen using Lean principles, reducing average order-to-delivery cycle time by 42% and cutting monthly inventory waste by ₹18,000.',
+        explanation: 'Applies MBA operations frameworks to a real (even if campus) context with quantified financial and time impact.'
+      }
+    ],
+    commonMistakes: [
+      "Using soft-skill-only bullets ('strong communicator', 'team player') with zero quantified business impact.",
+      "No specialization keywords — MBA resumes must reflect the target function (Consulting / Finance / Marketing) consistently throughout.",
+      "Listing MBA GPA without case competition wins, live project outcomes, or leadership roles that signal readiness for analyst-level responsibility."
+    ]
+  }
 };
