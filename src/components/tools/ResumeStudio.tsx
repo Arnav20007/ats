@@ -1718,6 +1718,69 @@ ${resume.education.map((edu) => `${edu.degree} - ${edu.school} (${edu.year})`).j
     showToast('Resume cleared', 'info');
   };
 
+  const handleDownloadScoreCardPng = () => {
+    try {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 566;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const bg = ctx.createLinearGradient(0, 0, 1080, 566);
+      bg.addColorStop(0, '#09090b');
+      bg.addColorStop(1, '#064e3b');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 1080, 566);
+
+      ctx.strokeStyle = 'rgba(16, 185, 129, 0.35)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(24, 24, 1032, 518);
+
+      ctx.fillStyle = '#34d399';
+      ctx.font = 'bold 24px Inter, system-ui, sans-serif';
+      ctx.fillText('ATSCHECK.TECH · IN-BROWSER ATS AUDIT', 64, 86);
+
+      const displayName = (resume.name || 'Candidate Resume').slice(0, 36);
+      ctx.fillStyle = '#e4e4e7';
+      ctx.font = '600 28px Inter, system-ui, sans-serif';
+      ctx.fillText(displayName, 64, 134);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '900 124px Inter, system-ui, sans-serif';
+      ctx.fillText(`${compositeScore}`, 64, 290);
+      const scoreWidth = ctx.measureText(`${compositeScore}`).width;
+      ctx.fillStyle = '#a1a1aa';
+      ctx.font = '600 44px Inter, system-ui, sans-serif';
+      ctx.fillText('/ 100', 76 + scoreWidth, 290);
+
+      const statusText = compositeScore >= 80 ? 'ATS READY · STRONG MATCH' : compositeScore >= 60 ? 'GOOD BASE · NEEDS POLISH' : 'NEEDS ATS OPTIMIZATION';
+      ctx.fillStyle = compositeScore >= 80 ? '#10b981' : '#f59e0b';
+      ctx.font = 'bold 24px Inter, system-ui, sans-serif';
+      ctx.fillText(statusText, 64, 344);
+
+      ctx.fillStyle = 'rgba(255,255,255,0.12)';
+      ctx.fillRect(64, 372, 952, 18);
+      ctx.fillStyle = compositeScore >= 80 ? '#10b981' : '#f59e0b';
+      ctx.fillRect(64, 372, Math.max(24, (952 * Math.min(100, compositeScore)) / 100), 18);
+
+      ctx.fillStyle = '#d4d4d8';
+      ctx.font = '500 22px Inter, system-ui, sans-serif';
+      ctx.fillText('✓ Single-Column Parse Check   ✓ X-Y-Z Metrics Audit   ✓ Zero Login / 100% Free', 64, 444);
+
+      ctx.fillStyle = '#34d399';
+      ctx.font = 'bold 24px Inter, system-ui, sans-serif';
+      ctx.fillText('Test your resume free in 10 seconds → https://atscheck.tech', 64, 504);
+
+      const link = document.createElement('a');
+      link.download = `atscheck-scorecard-${compositeScore}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast('Score Card PNG downloaded! Share it on LinkedIn or WhatsApp.', 'sparkle');
+    } catch {
+      showToast('Unable to generate PNG in this browser.', 'error');
+    }
+  };
+
   return (
     <>
       {/* Hidden File Input */}
@@ -1931,32 +1994,36 @@ ${resume.education.map((edu) => `${edu.degree} - ${edu.school} (${edu.year})`).j
                     </button>
                   </div>
 
-                  {/* Quick Sample Selector */}
-                  <div className="flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm text-slate-500 dark:text-zinc-400 font-medium pt-1">
-                    <span>Or test with a sample profile:</span>
-                    <button
-                      type="button"
-                      onClick={() => handleSelectSample('software_engineer')}
-                      className="text-emerald-700 dark:text-emerald-400 hover:underline font-semibold cursor-pointer"
-                    >
-                      Software Eng
-                    </button>
-                    <span>·</span>
-                    <button
-                      type="button"
-                      onClick={() => handleSelectSample('product_manager')}
-                      className="text-emerald-700 dark:text-emerald-400 hover:underline font-semibold cursor-pointer"
-                    >
-                      Product Mgr
-                    </button>
-                    <span>·</span>
-                    <button
-                      type="button"
-                      onClick={() => handleSelectSample('ai_ml_engineer')}
-                      className="text-emerald-700 dark:text-emerald-400 hover:underline font-semibold cursor-pointer"
-                    >
-                      AI/ML
-                    </button>
+                  {/* Quick Sample Selector / 1-Click Live Demo */}
+                  <div className="pt-2 space-y-2">
+                    <div className="flex flex-wrap items-center justify-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => handleSelectSample('software_engineer')}
+                        className="px-4 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/70 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+                      >
+                        <Zap className="w-3.5 h-3.5" />
+                        <span>No PDF handy? Try 1-Click Live Demo (SWE)</span>
+                      </button>
+                    </div>
+                    <div className="flex flex-wrap items-center justify-center gap-2 text-xs text-slate-500 dark:text-zinc-400 font-medium">
+                      <span>More samples:</span>
+                      <button
+                        type="button"
+                        onClick={() => handleSelectSample('product_manager')}
+                        className="text-emerald-700 dark:text-emerald-400 hover:underline font-semibold cursor-pointer"
+                      >
+                        Product Mgr
+                      </button>
+                      <span>·</span>
+                      <button
+                        type="button"
+                        onClick={() => handleSelectSample('ai_ml_engineer')}
+                        className="text-emerald-700 dark:text-emerald-400 hover:underline font-semibold cursor-pointer"
+                      >
+                        AI/ML
+                      </button>
+                    </div>
                   </div>
                 </div>
 
@@ -4594,6 +4661,16 @@ ${resume.education.map((edu) => `${edu.degree} - ${edu.school} (${edu.year})`).j
 
             {/* Share Channels */}
             <div className="space-y-2.5">
+              {/* Download PNG Score Card */}
+              <button
+                type="button"
+                onClick={handleDownloadScoreCardPng}
+                className="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
+              >
+                <Download className="w-4 h-4" />
+                <span>Download Score Card (PNG)</span>
+              </button>
+
               {/* WhatsApp Share Button */}
               <a
                 href={'https://api.whatsapp.com/send?text=' + encodeURIComponent(

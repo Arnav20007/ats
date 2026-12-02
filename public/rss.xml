@@ -5,7 +5,7 @@
     <link>https://atscheck.tech</link>
     <description>Index of ATSCheck resume review tools, formatting guidance, and role-specific resume keyword pages. Entries are not dated articles.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:13:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:52:43 GMT</lastBuildDate>
     <atom:link href="https://atscheck.tech/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Free ATS Resume Score Checker &amp; Keyword Matcher</title>
@@ -474,6 +474,12 @@
       <link>https://atscheck.tech/keywords/jpmorgan-software-engineer-resume</link>
       <guid isPermaLink="true">https://atscheck.tech/keywords/jpmorgan-software-engineer-resume</guid>
       <description>Target JPMorgan Chase software engineer ATS keywords: Java, Spring Boot, microservices, Kafka, AWS, and fintech scale metrics. Check your resume free.</description>
+    </item>
+    <item>
+      <title>FAANG Resume Template &amp; ATS Keywords (2026)</title>
+      <link>https://atscheck.tech/keywords/faang-resume-template</link>
+      <guid isPermaLink="true">https://atscheck.tech/keywords/faang-resume-template</guid>
+      <description>Download free single-column FAANG resume templates and ATS keywords for Amazon, Google, Meta, and Microsoft SDE roles. Pass automated screening free.</description>
     </item>
   </channel>
 </rss>

@@ -658,6 +658,7 @@ function AppContent({ initialPath }: AppProps) {
               </h4>
               <ul className="space-y-2.5">
                 {[
+                  { label: 'FAANG Resume Template (2026)', href: '/keywords/faang-resume-template', action: () => navigateTo('keywords', 'faang-resume-template') },
                   { label: 'Amazon SDE Fresher Resume', href: '/keywords/amazon-sde', action: () => navigateTo('keywords', 'amazon-sde') },
                   { label: 'Google SWE Intern Resume', href: '/keywords/google-swe-intern', action: () => navigateTo('keywords', 'google-swe-intern') },
                   { label: 'Java Fresher Resume Keywords', href: '/keywords/java-developer-fresher', action: () => navigateTo('keywords', 'java-developer-fresher') },

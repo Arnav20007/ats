@@ -3674,5 +3674,56 @@ categories: [
       "Omitting Java or Spring Boot if you know them — JPMorgan’s largest India engineering footprint runs on Java.",
       "Using a 2-column or graphic-heavy PDF that scrambles on enterprise application portals."
     ]
+  },
+  faang_resume_template: {
+    roleTitle: 'FAANG Resume Template',
+    metaDescription: 'Download free single-column FAANG resume templates and ATS keywords for Amazon, Google, Meta, and Microsoft SDE roles. Pass automated screening free.',
+    overview: 'A winning FAANG resume template (used by engineers at Meta, Amazon, Apple, Netflix, Google, and Microsoft) is strictly single-column, 1-page for 0–5 years experience, black-and-white, and built around Google X-Y-Z impact bullets. Fancy two-column Canva designs and skill-bar graphics fail Greenhouse, Lever, and Amazon Workday parsers.',
+    starterTemplateKey: 'software_engineer',
+    recruiterScreeningChecklist: [
+      "Is your FAANG resume template a clean single-column layout (LaTeX / Jake's Resume / plain Word) with zero tables or graphics?",
+      "Does every experience and project bullet follow the Google X-Y-Z formula (Accomplished X as measured by Y, by doing Z)?",
+      "Are scale metrics explicit (QPS, p99 latency, DAU, revenue $, % latency reduction, test coverage)?"
+    ],
+    atsFormattingAdvice: "Use a single-column reverse-chronological layout: Header (Name + Email + Phone + LinkedIn + GitHub) → Education (if fresher/recent grad) → Experience → Projects → Technical Skills. Keep margins between 0.5–0.75 inches and export as a selectable text PDF.",
+    categories: [
+      {
+        categoryName: 'FAANG Core Engineering Stack',
+        description: 'High-signal languages and systems fundamentals screened by Big Tech ATS.',
+        keywords: ['Data Structures & Algorithms', 'System Design & Scalability', 'Java / C++ / Python / Go', 'TypeScript / React.js', 'Distributed Systems', 'Microservices & gRPC', 'REST & GraphQL APIs', 'SQL & NoSQL (DynamoDB / Cassandra)']
+      },
+      {
+        categoryName: 'Cloud, Infra & Scale Metrics',
+        description: 'Production infrastructure and reliability terms expected at FAANG scale.',
+        keywords: ['AWS / GCP / Azure', 'Kubernetes & Docker', 'Redis Caching', 'Apache Kafka', 'p99 Latency Reduction', 'Throughput (QPS / RPS)', '99.99% Availability SLA', 'CI/CD & Automated Testing']
+      },
+      {
+        categoryName: 'FAANG Behavioral & Ownership',
+        description: 'Signals aligned with Amazon Leadership Principles & Google Googleyness.',
+        keywords: ['End-to-End Ownership', 'Cross-Functional Collaboration', 'Design Docs & RFCs', 'Code Review & Mentorship', 'On-Call & Incident Response', 'A/B Experimentation']
+      },
+      {
+        categoryName: 'FAANG Template Rules',
+        description: 'Exact structural rules for passing Big Tech resume screens.',
+        keywords: ['Single-Column Layout', '1-Page Limit (0–5 YoE)', 'Zero Photos or Icons', 'Zero Skill Rating Bars', 'Selectable PDF Text', 'Google X-Y-Z Bullets']
+      }
+    ],
+    googleXyzExamples: [
+      {
+        title: 'Distributed Backend Impact (Amazon / Google Style)',
+        formula: 'Reduced p99 checkout API latency by 47% (from 380ms to 200ms) across 15K QPS by introducing Redis read-through caching and optimizing PostgreSQL composite indexes.',
+        explanation: 'Classic Google X-Y-Z format: measurable outcome (47% latency drop), scale context (15K QPS), and exact technical mechanism.'
+      },
+      {
+        title: 'Early-Career / Intern FAANG Project Bullet',
+        formula: 'Engineered a real-time log anomaly detector in Python and Kafka processing 1.2M events/hour with 96% precision, cutting mean-time-to-detect (MTTD) production outages by 35%.',
+        explanation: 'Demonstrates high-throughput engineering and operational impact even at intern or fresher level.'
+      }
+    ],
+    commonMistakes: [
+      "Using a 2-column colorful template instead of a clean single-column FAANG resume format — Big Tech recruiters spend ~6 seconds scanning.",
+      "Writing generic responsibilities ('Worked on backend APIs') instead of quantified X-Y-Z engineering achievements.",
+      "Including an Objective paragraph or soft-skill buzzwords ('hardworking, passionate') that waste precious single-page space."
+    ]
   }
 };
