@@ -18,8 +18,10 @@ const vite = await createServer({
   logLevel: 'error'
 });
 let App;
+let ROLE_KEYWORD_PROFILES = {};
 try {
   ({ default: App } = await vite.ssrLoadModule('/src/App.tsx'));
+  ({ ROLE_KEYWORD_PROFILES } = await vite.ssrLoadModule('/src/data/roleKeywords.ts'));
   const renderPage = (pathname) => renderToString(createElement(App, { initialPath: pathname }))
     .replace(/<link rel="preload"[^>]*\/>/g, '');
 
@@ -88,8 +90,7 @@ const pageSchema = (page) => {
     });
   }
 
-  return {
-    '@context': 'https://schema.org',
+  const baseWebPage = {
     '@type': pageType,
     '@id': `${siteUrl}${page.path}#webpage`,
     name: page.title,
@@ -100,6 +101,60 @@ const pageSchema = (page) => {
       '@type': 'BreadcrumbList',
       itemListElement: breadcrumbItems
     }
+  };
+
+  if (isRoleKeywordsPage) {
+    const slug = page.path.replace('/keywords/', '');
+    const roleData = ROLE_KEYWORD_PROFILES[slug] || ROLE_KEYWORD_PROFILES[slug.replace(/-/g, '_')];
+    if (roleData) {
+      const topKeywords = (roleData.categories || [])
+        .slice(0, 2)
+        .flatMap((c) => c.keywords || [])
+        .slice(0, 10)
+        .join(', ');
+
+      return {
+        '@context': 'https://schema.org',
+        '@graph': [
+          baseWebPage,
+          {
+            '@type': 'FAQPage',
+            '@id': `${siteUrl}${page.path}#faq`,
+            mainEntity: [
+              {
+                '@type': 'Question',
+                name: `What ATS keywords are most important for a ${roleData.roleTitle} resume?`,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: `${roleData.overview} Top ATS keywords include: ${topKeywords}.`
+                }
+              },
+              {
+                '@type': 'Question',
+                name: `How should I format a ${roleData.roleTitle} resume to pass ATS?`,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: roleData.atsFormattingAdvice
+                }
+              },
+              {
+                '@type': 'Question',
+                name: `What are common ${roleData.roleTitle} resume mistakes to avoid?`,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: (roleData.commonMistakes || []).join(' ')
+                }
+              }
+            ]
+          }
+        ]
+      };
+    }
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    ...baseWebPage
   };
 };
 const makePage = (page, bodyMarkup, isNotFound = false) => {
